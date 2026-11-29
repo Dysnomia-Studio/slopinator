@@ -3,11 +3,11 @@
     "steamStoreAppId": "4126040",
     "aiFlags": {
         "art": "warning",
-        "code": "unknwon",
+        "code": "unknown",
         "marketing": "warning",
-        "sound": "unknwon",
-        "translation": "unknwon",
-        "voice": "unknwon",
+        "sound": "unknown",
+        "translation": "unknown",
+        "voice": "unknown",
         "writing": "ai"
     },
     "sources": [
