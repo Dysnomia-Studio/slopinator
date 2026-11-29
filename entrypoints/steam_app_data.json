@@ -1726,6 +1726,13 @@
             "https://aftermath.site/big-walk-ai-igf-jurors-controversy/"
         ]
     },
+    "1478970": {
+        "art": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/app/1478970/Olympius/"
+        ]
+    },
     "1482750": {
         "art": 1,
         "code": 1,
@@ -3504,6 +3511,12 @@
         "voice": 5,
         "sources": [
             "https://store.steampowered.com/app/2885330/Fractured_Mind/"
+        ]
+    },
+    "2887580": {
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/app/2887580/Active_Matter/"
         ]
     },
     "2906890": {
@@ -5569,6 +5582,20 @@
         "sources": [
             "https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
+        ]
+    },
+    "4126040": {
+        "art": 3,
+        "code": -1,
+        "marketing": 3,
+        "sound": -1,
+        "translation": -1,
+        "voice": -1,
+        "writing": 5,
+        "sources": [
+            "https://aniimo-game.wiki/systems/ai/",
+            "Warning are because lots of marketing material and art are very suspicious, need strong sources to switch the flags to 'ai'.",
+            "Possible huge undisclosed AI usage."
         ]
     },
     "4127730": {
