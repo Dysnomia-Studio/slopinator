@@ -1,0 +1,18 @@
+{
+    "name": "Aniimo",
+    "steamStoreAppId": "4126040",
+    "aiFlags": {
+        "art": "warning",
+        "code": "unknwon",
+        "marketing": "warning",
+        "sound": "unknwon",
+        "translation": "unknwon",
+        "voice": "unknwon",
+        "writing": "ai"
+    },
+    "sources": [
+        "https://aniimo-game.wiki/systems/ai/",
+        "Warning are because lots of marketing material and art are very suspicious, need strong sources to switch the flags to 'ai'.",
+        "Possible huge undisclosed AI usage."
+    ]
+}
