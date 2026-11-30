@@ -1,0 +1,16 @@
+{
+    "name": "Blood Orange: Definitive Edition",
+    "steamStoreAppId": "2655840",
+    "aiFlags": {
+        "art": "human",
+        "code": "human",
+        "marketing": "human",
+        "sound": "human",
+        "translation": "human",
+        "voice": "human",
+        "writing": "human"
+    },
+    "sources": [
+        "https://bsky.app/starter-pack/did:plc:awzktsjgx2irvp3lswzgx2cl/3muwoqu6xgf2o"
+    ]
+}
