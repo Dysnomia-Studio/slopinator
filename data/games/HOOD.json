@@ -1,0 +1,16 @@
+{
+    "name": "HOOD",
+    "steamStoreAppId": "5165390",
+    "aiFlags": {
+        "art": "human",
+        "code": "ai",
+        "marketing": "unknown",
+        "sound": "human",
+        "translation": "ai",
+        "voice": "unknown",
+        "writing": "unknown"
+    },
+    "sources": [
+        "https://store.steampowered.com/app/5165390/HOOD/"
+    ]
+}
