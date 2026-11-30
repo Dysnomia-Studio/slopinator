@@ -1,0 +1,17 @@
+{
+    "name": "Scourge of Eldryngard",
+    "steamStoreAppId": "4624130",
+    "aiFlags": {
+        "art": "ai",
+        "code": "ai",
+        "marketing": "ai",
+        "sound": "unknown",
+        "translation": "ai",
+        "voice": "ai",
+        "writing": "ai"
+    },
+    "sources": [
+        "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+        "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+    ]
+}

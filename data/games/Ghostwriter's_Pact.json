@@ -1,0 +1,17 @@
+{
+    "name": "Ghostwriter's Pact",
+    "steamStoreAppId": "4325170",
+    "aiFlags": {
+        "art": "ai",
+        "code": "ai",
+        "marketing": "ai",
+        "sound": "ai",
+        "translation": "ai",
+        "voice": "unknown",
+        "writing": "ai"
+    },
+    "sources": [
+        "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+        "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+    ]
+}

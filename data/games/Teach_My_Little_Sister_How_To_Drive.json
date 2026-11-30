@@ -1,0 +1,17 @@
+{
+    "name": "Teach My Little Sister How To Drive",
+    "steamStoreAppId": "3948460",
+    "aiFlags": {
+        "art": "unknown",
+        "code": "ai",
+        "marketing": "unknown",
+        "sound": "unknown",
+        "translation": "ai",
+        "voice": "ai",
+        "writing": "ai"
+    },
+    "sources": [
+        "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+        "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+    ]
+}

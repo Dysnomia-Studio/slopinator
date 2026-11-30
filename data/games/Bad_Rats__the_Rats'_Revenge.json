@@ -1,0 +1,17 @@
+{
+    "name": "Bad Rats: the Rats' Revenge",
+    "steamStoreAppId": "34900",
+    "aiFlags": {
+        "art": "ai",
+        "code": "ai",
+        "marketing": "ai",
+        "sound": "ai",
+        "translation": "ai",
+        "voice": "ai",
+        "writing": "ai"
+    },
+    "sources": [
+        "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+        "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+    ]
+}

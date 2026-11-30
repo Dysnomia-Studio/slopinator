@@ -1,0 +1,17 @@
+{
+    "name": "When the Embers Wake",
+    "steamStoreAppId": "3986340",
+    "aiFlags": {
+        "art": "unknown",
+        "code": "unknown",
+        "marketing": "unknown",
+        "sound": "unknown",
+        "translation": "unknown",
+        "voice": "ai",
+        "writing": "ai"
+    },
+    "sources": [
+        "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+        "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+    ]
+}

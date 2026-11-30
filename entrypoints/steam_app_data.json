@@ -35,6 +35,19 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "34900": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "sound": 5,
+        "translation": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "55000": {
         "art": 1,
         "code": 1,
@@ -1298,6 +1311,16 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "1106680": {
+        "art": 5,
+        "code": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "1106910": {
         "art": 1,
         "code": 1,
@@ -1638,6 +1661,13 @@
         "translation": 5,
         "sources": [
             "https://store.steampowered.com/app/1331550/Big_Ambitions/"
+        ]
+    },
+    "1353450": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "1357210": {
@@ -1993,6 +2023,13 @@
         "writing": 1,
         "sources": [
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+        ]
+    },
+    "1631230": {
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "1637180": {
@@ -2612,6 +2649,14 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "2121450": {
+        "code": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "2134060": {
         "art": 1,
         "code": 1,
@@ -2806,6 +2851,20 @@
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
         ]
     },
+    "2268520": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "2272360": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "2272770": {
         "art": 1,
         "code": 1,
@@ -2961,6 +3020,13 @@
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
         ]
     },
+    "2393580": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "2399110": {
         "art": 1,
         "code": 1,
@@ -2971,6 +3037,13 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "2403830": {
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "2406810": {
@@ -2995,6 +3068,13 @@
         "writing": 1,
         "sources": [
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+        ]
+    },
+    "2412280": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "2417530": {
@@ -3070,6 +3150,13 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "2542850": {
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "2547400": {
         "art": 1,
         "code": 1,
@@ -3092,6 +3179,25 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "2577730": {
+        "art": 5,
+        "code": 5,
+        "translation": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "2585580": {
+        "art": 5,
+        "translation": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "2591070": {
@@ -3141,6 +3247,13 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "2622280": {
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "2625420": {
@@ -3308,6 +3421,14 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "2732210": {
+        "code": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "2737070": {
         "art": 5,
         "sources": [
@@ -3329,7 +3450,17 @@
     "2749950": {
         "art": 5,
         "sources": [
-            "https://store.steampowered.com/app/2749950/Esports_Manager_2026/"
+            "https://store.steampowered.com/app/2749950/Esports_Manager_2026/",
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "2761000": {
+        "art": 5,
+        "marketing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "2769240": {
@@ -3372,6 +3503,17 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "2822360": {
+        "art": 5,
+        "code": 5,
+        "sound": 5,
+        "translation": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "2828020": {
@@ -3458,6 +3600,20 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "2868850": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "2870420": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "2870530": {
         "art": 1,
         "code": 1,
@@ -3507,6 +3663,15 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "2884720": {
+        "art": 5,
+        "code": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "2885330": {
         "voice": 5,
         "sources": [
@@ -3531,10 +3696,35 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "2909420": {
+        "art": 5,
+        "translation": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "2916430": {
         "marketing": 5,
         "sources": [
             "https://store.steampowered.com/app/2916430/Fast_Food_Simulator/"
+        ]
+    },
+    "2926700": {
+        "art": 5,
+        "translation": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "2927490": {
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "2929310": {
@@ -3560,6 +3750,13 @@
         "sources": [
             "https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
+        ]
+    },
+    "2936470": {
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "2944610": {
@@ -3623,6 +3820,13 @@
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
         ]
     },
+    "2961120": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "2962940": {
         "art": 1,
         "code": 1,
@@ -3666,6 +3870,14 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "2980350": {
+        "art": 5,
+        "code": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "2980870": {
         "art": 1,
         "code": 1,
@@ -3700,6 +3912,13 @@
         "sources": [
             "https://store.steampowered.com/app/2988120/Never_Be_Alone/",
             "https://store.steampowered.com/app/3012110/Never_Be_Alone_Demo/"
+        ]
+    },
+    "2990190": {
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "2990360": {
@@ -3833,6 +4052,13 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "3056270": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "3056570": {
         "art": 1,
         "code": 1,
@@ -3963,6 +4189,14 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "3132780": {
+        "art": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "3133320": {
         "art": 1,
         "code": 1,
@@ -4013,6 +4247,13 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "3136490": {
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "3139060": {
         "art": 1,
         "code": 1,
@@ -4023,6 +4264,15 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "3139290": {
+        "art": 5,
+        "code": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "3139570": {
@@ -4049,6 +4299,13 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "3160580": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "3165420": {
         "art": 1,
         "code": 1,
@@ -4071,6 +4328,15 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "3189430": {
+        "art": 5,
+        "translation": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "3193330": {
@@ -4096,6 +4362,30 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "3206410": {
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "3213120": {
+        "art": 5,
+        "sound": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "3213790": {
+        "translation": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "3217090": {
@@ -4227,6 +4517,14 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "3261140": {
+        "art": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "3274530": {
         "translation": 5,
         "writing": 5,
@@ -4277,6 +4575,15 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "3304570": {
+        "art": 5,
+        "translation": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "3307200": {
@@ -4359,10 +4666,31 @@
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
         ]
     },
+    "3392560": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "3393110": {
         "art": 5,
         "sources": [
             "https://store.steampowered.com/app/3393110/AION_2/"
+        ]
+    },
+    "3400030": {
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "3405130": {
+        "sound": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "3407360": {
@@ -4375,6 +4703,17 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "3410930": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "3411970": {
@@ -4404,6 +4743,37 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "3415380": {
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "3415530": {
+        "art": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "3427550": {
+        "art": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "3440120": {
+        "art": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "3440260": {
         "art": 1,
         "code": 1,
@@ -4426,6 +4796,14 @@
         "writing": 1,
         "sources": [
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+        ]
+    },
+    "3446850": {
+        "translation": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "3458180": {
@@ -4462,6 +4840,13 @@
         "writing": 1,
         "sources": [
             "https://store.steampowered.com/app/3473250/BroomSweeper/"
+        ]
+    },
+    "3474140": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "3474790": {
@@ -4507,6 +4892,22 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "3484730": {
+        "sound": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "3495740": {
+        "art": 5,
+        "code": 5,
+        "sound": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "3498700": {
         "art": 1,
         "code": 1,
@@ -4544,6 +4945,14 @@
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
         ]
     },
+    "3509460": {
+        "art": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "3512300": {
         "art": 1,
         "code": 1,
@@ -4556,11 +4965,27 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "3517930": {
+        "art": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "3520250": {
         "art": 5,
         "marketing": 5,
         "sources": [
             "https://store.steampowered.com/app/3520250/MR_DONALD_SAVE_VATICAN/"
+        ]
+    },
+    "3529400": {
+        "art": 5,
+        "code": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "3545170": {
@@ -4700,6 +5125,13 @@
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
         ]
     },
+    "3592240": {
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "3598860": {
         "art": 1,
         "code": 1,
@@ -4723,6 +5155,14 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "3630150": {
+        "art": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "3634710": {
@@ -4809,6 +5249,23 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "3644160": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "3648400": {
+        "art": 5,
+        "code": 5,
+        "translation": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "3650210": {
@@ -5027,6 +5484,14 @@
             "https://store.steampowered.com/app/3740090/Bruisers_2D_Boxing/"
         ]
     },
+    "3743680": {
+        "art": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "3764400": {
         "art": 5,
         "sources": [
@@ -5180,6 +5645,13 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "3833620": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "3834910": {
         "art": 1,
         "code": 1,
@@ -5268,6 +5740,20 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "3856360": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "3856480": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "3862100": {
         "art": 1,
         "code": 1,
@@ -5279,6 +5765,19 @@
         "sources": [
             "https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
+        ]
+    },
+    "3865080": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "sound": 5,
+        "translation": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "3869670": {
@@ -5318,6 +5817,14 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "3888300": {
+        "translation": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "3917260": {
         "art": 1,
         "code": 1,
@@ -5330,6 +5837,13 @@
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r",
             "https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
+        ]
+    },
+    "3922140": {
+        "sound": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "3925340": {
@@ -5355,6 +5869,13 @@
         "sources": [
             "Slop-Inator developer created this game!",
             "https://blog.dysnomia.studio/blog/en/2026-11-18_generative_ai/"
+        ]
+    },
+    "3936350": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "3940440": {
@@ -5384,6 +5905,16 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "3948460": {
+        "code": 5,
+        "translation": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "3963580": {
         "art": 1,
         "code": 1,
@@ -5409,6 +5940,14 @@
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
         ]
     },
+    "3968080": {
+        "art": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "3971340": {
         "art": 1,
         "code": 1,
@@ -5419,6 +5958,30 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "3982430": {
+        "art": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "3986340": {
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "3999820": {
+        "translation": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4009220": {
@@ -5471,6 +6034,25 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "4030320": {
+        "art": 5,
+        "code": 5,
+        "sound": 5,
+        "translation": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4033640": {
+        "code": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4044300": {
         "art": 1,
         "code": 1,
@@ -5481,6 +6063,24 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "4047220": {
+        "code": 5,
+        "marketing": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4049430": {
+        "art": 5,
+        "sound": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4059160": {
@@ -5495,6 +6095,24 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "4062250": {
+        "art": 5,
+        "code": 5,
+        "sound": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4066390": {
+        "art": 5,
+        "sound": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4070560": {
         "art": 1,
         "code": 1,
@@ -5506,6 +6124,21 @@
         "sources": [
             "https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
+        ]
+    },
+    "4074610": {
+        "art": 5,
+        "marketing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4076270": {
+        "code": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4080220": {
@@ -5526,6 +6159,18 @@
         "sources": [
             "https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
+        ]
+    },
+    "4084120": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "translation": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4094660": {
@@ -5571,6 +6216,15 @@
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
         ]
     },
+    "4109840": {
+        "art": 5,
+        "code": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4113970": {
         "art": 1,
         "code": 1,
@@ -5582,6 +6236,15 @@
         "sources": [
             "https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
+        ]
+    },
+    "4121560": {
+        "art": 5,
+        "code": 5,
+        "sound": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4126040": {
@@ -5605,6 +6268,14 @@
         "sources": [
             "https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
+        ]
+    },
+    "4130990": {
+        "art": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4135570": {
@@ -5650,6 +6321,13 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "4160920": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4162050": {
         "art": 1,
         "code": 1,
@@ -5686,6 +6364,13 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "4174620": {
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4178950": {
         "art": 1,
         "code": 1,
@@ -5711,6 +6396,21 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "4186720": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4190150": {
+        "art": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4197610": {
         "art": 5,
         "translation": 5,
@@ -5731,6 +6431,52 @@
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r",
             "https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
+        ]
+    },
+    "4209920": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "sound": 5,
+        "translation": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4211050": {
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4220670": {
+        "art": 5,
+        "marketing": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4224660": {
+        "art": 5,
+        "sound": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4229880": {
+        "sound": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4232750": {
@@ -5771,10 +6517,29 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "4260690": {
+        "art": 5,
+        "marketing": 5,
+        "sound": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4262410": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4262460": {
         "art": 5,
         "sources": [
-            "https://store.steampowered.com/app/4262460/ROB_RUN/"
+            "https://store.steampowered.com/app/4262460/ROB_RUN/",
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4268820": {
@@ -5814,6 +6579,56 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "4277700": {
+        "art": 5,
+        "sound": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4285180": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4285550": {
+        "art": 5,
+        "sound": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4292290": {
+        "art": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4293110": {
+        "art": 5,
+        "code": 5,
+        "sound": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4302760": {
+        "code": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4305040": {
         "art": 1,
         "code": 1,
@@ -5824,6 +6639,15 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "4306040": {
+        "code": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4309480": {
@@ -5837,6 +6661,54 @@
         "sources": [
             "https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
+        ]
+    },
+    "4312750": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "sound": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4314600": {
+        "art": 5,
+        "code": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4325170": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "sound": 5,
+        "translation": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4331130": {
+        "art": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4336400": {
+        "code": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4351070": {
@@ -5901,6 +6773,37 @@
         "sources": [
             "https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
+        ]
+    },
+    "4364650": {
+        "art": 5,
+        "code": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4370190": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4370480": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4373490": {
+        "art": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4386890": {
@@ -5979,6 +6882,13 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "4430440": {
+        "code": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4435490": {
         "art": 5,
         "marketing": 5,
@@ -5987,6 +6897,15 @@
             "https://ixbt.games/en/news/2026/08/23/call-of-duty-modern-warfare-4-otmeniaiut-za-neiroslop-i-zasypaiut-otricatelnymi-otzyvami-no-ona-v-tope-prodaz-steam.html",
             "https://www.ign.com/articles/call-of-duty-socials-accidentally-post-placeholder-marketing-image-for-modern-warfare-4-fans-suspect-ai-usage",
             "https://www.pcgamer.com/games/call-of-duty/no-modern-warfare-4s-gunny-loadout-assistant-isnt-a-chatbot-but-its-developer-is-using-ai-elsewhere/"
+        ]
+    },
+    "4437020": {
+        "art": 5,
+        "sound": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4457030": {
@@ -6018,6 +6937,19 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "4462700": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "sound": 5,
+        "translation": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4462890": {
@@ -6056,6 +6988,14 @@
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
         ]
     },
+    "4478640": {
+        "art": 5,
+        "code": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4485070": {
         "art": 1,
         "code": 1,
@@ -6069,6 +7009,15 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "4489700": {
+        "art": 5,
+        "sound": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4493130": {
         "art": 1,
         "sound": 1,
@@ -6076,6 +7025,25 @@
         "writing": 1,
         "sources": [
             "https://store.steampowered.com/app/4493130/SkiEO_Ski_Resort_Tycoon/"
+        ]
+    },
+    "4503110": {
+        "art": 5,
+        "code": 5,
+        "sound": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4503570": {
+        "art": 5,
+        "code": 5,
+        "translation": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4504240": {
@@ -6089,6 +7057,14 @@
         "sources": [
             "https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
+        ]
+    },
+    "4513380": {
+        "marketing": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4513510": {
@@ -6156,6 +7132,34 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "4534780": {
+        "code": 5,
+        "marketing": 5,
+        "translation": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4535020": {
+        "art": 5,
+        "code": 5,
+        "sound": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4543080": {
+        "art": 5,
+        "code": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4546870": {
         "art": 1,
         "code": 1,
@@ -6182,6 +7186,21 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "4553780": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4561980": {
+        "code": 5,
+        "marketing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4566010": {
         "art": 1,
         "code": 1,
@@ -6193,6 +7212,13 @@
         "sources": [
             "https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
+        ]
+    },
+    "4568060": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4573540": {
@@ -6208,6 +7234,54 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "4580330": {
+        "art": 5,
+        "code": 5,
+        "sound": 5,
+        "translation": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4596000": {
+        "art": 5,
+        "sound": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4599470": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4603100": {
+        "art": 5,
+        "code": 5,
+        "translation": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4606790": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "sound": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4609300": {
         "art": 1,
         "code": 1,
@@ -6221,10 +7295,37 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "4624130": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "translation": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4630570": {
         "voice": 5,
         "sources": [
             "https://store.steampowered.com/app/4630570/RUNNING_TRAIN_走ル列車/"
+        ]
+    },
+    "4636430": {
+        "art": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4639070": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4640140": {
@@ -6238,6 +7339,13 @@
         "sources": [
             "https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
+        ]
+    },
+    "4650370": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4653580": {
@@ -6262,6 +7370,37 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "4661340": {
+        "code": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4662260": {
+        "art": 5,
+        "code": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4663080": {
+        "art": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4667250": {
+        "art": 5,
+        "code": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4667970": {
@@ -6298,10 +7437,32 @@
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
         ]
     },
+    "4678050": {
+        "art": 5,
+        "code": 5,
+        "sound": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4678800": {
         "voice": 5,
         "sources": [
             "https://store.steampowered.com/app/4678800/Train_Sim_World_7/"
+        ]
+    },
+    "4682840": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "sound": 5,
+        "translation": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4685850": {
@@ -6365,6 +7526,26 @@
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
         ]
     },
+    "4707190": {
+        "art": 5,
+        "code": 5,
+        "sound": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4708270": {
+        "art": 5,
+        "code": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4714860": {
         "art": 1,
         "code": 1,
@@ -6380,6 +7561,14 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "4719600": {
+        "art": 5,
+        "code": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4720620": {
         "art": 1,
         "code": 1,
@@ -6390,6 +7579,24 @@
         "writing": 1,
         "sources": [
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+        ]
+    },
+    "4731380": {
+        "code": 5,
+        "sound": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4731610": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4733520": {
@@ -6417,6 +7624,84 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "4738330": {
+        "art": 5,
+        "code": 5,
+        "sound": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4741590": {
+        "art": 5,
+        "code": 5,
+        "translation": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4757690": {
+        "art": 5,
+        "code": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4764420": {
+        "art": 5,
+        "code": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4786130": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4794780": {
+        "code": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4808180": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4821670": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "translation": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4822050": {
+        "code": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4825820": {
         "art": 1,
         "code": 1,
@@ -6428,6 +7713,58 @@
         "sources": [
             "https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
+        ]
+    },
+    "4827000": {
+        "art": 5,
+        "code": 5,
+        "sound": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4828340": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "sound": 5,
+        "translation": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4828390": {
+        "art": 5,
+        "marketing": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4832870": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "sound": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4840950": {
+        "art": 5,
+        "sound": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4852570": {
@@ -6456,6 +7793,27 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "4859830": {
+        "art": 5,
+        "code": 5,
+        "translation": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4860010": {
+        "art": 5,
+        "code": 5,
+        "translation": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4861420": {
         "art": 1,
         "code": 1,
@@ -6466,6 +7824,23 @@
         "writing": 1,
         "sources": [
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+        ]
+    },
+    "4864990": {
+        "art": 5,
+        "code": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4872620": {
+        "art": 5,
+        "sound": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4874170": {
@@ -6481,6 +7856,32 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "4877330": {
+        "code": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4878180": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "sound": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4886450": {
+        "code": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4887360": {
         "code": 5,
         "sources": [
@@ -6493,6 +7894,33 @@
             "https://store.steampowered.com/app/4901540/Brick_Buddies/"
         ]
     },
+    "4903800": {
+        "art": 5,
+        "marketing": 5,
+        "translation": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4908080": {
+        "art": 5,
+        "code": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4912990": {
+        "art": 5,
+        "marketing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4915700": {
         "art": 5,
         "sound": 5,
@@ -6501,6 +7929,23 @@
         "sources": [
             "https://store.steampowered.com/app/4915700/Ebbtide/",
             "https://store.steampowered.com/news/app/4915700/view/716793726963286040"
+        ]
+    },
+    "4916780": {
+        "art": 5,
+        "code": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4917820": {
+        "code": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4931850": {
@@ -6514,6 +7959,15 @@
         "sources": [
             "https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
+        ]
+    },
+    "4935210": {
+        "code": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "4939960": {
@@ -6554,6 +8008,85 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "4957380": {
+        "art": 5,
+        "code": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4961220": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4962590": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4967130": {
+        "art": 5,
+        "sound": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4970390": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4970400": {
+        "art": 5,
+        "sound": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4970410": {
+        "art": 5,
+        "sound": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4970420": {
+        "art": 5,
+        "sound": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4970430": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4970440": {
+        "art": 5,
+        "sound": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4977030": {
         "art": 1,
         "code": 1,
@@ -6580,6 +8113,24 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46307989/sale/GamesWithoutAI"
         ]
     },
+    "4990730": {
+        "code": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4990780": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "sound": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
     "4993140": {
         "art": 1,
         "code": 1,
@@ -6590,6 +8141,16 @@
         "writing": 1,
         "sources": [
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+        ]
+    },
+    "5006180": {
+        "art": 5,
+        "sound": 5,
+        "translation": 5,
+        "voice": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "5028050": {
@@ -6611,6 +8172,14 @@
         "writing": 1,
         "sources": [
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+        ]
+    },
+    "5030380": {
+        "art": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "5032520": {
@@ -6727,6 +8296,13 @@
         "writing": 5,
         "sources": [
             "https://store.steampowered.com/app/5185890/Zombies_Arent_Real/"
+        ]
+    },
+    "5189950": {
+        "art": 5,
+        "sources": [
+            "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
     "5196330": {
