@@ -1,0 +1,17 @@
+{
+    "name": "My Card Is Better Than Your Card!",
+    "steamStoreAppId": "3617620",
+    "aiFlags": {
+        "art": "human",
+        "code": "human",
+        "marketing": "human",
+        "sound": "human",
+        "translation": "human",
+        "voice": "human",
+        "writing": "human"
+    },
+    "sources": [
+        "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+        "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+    ]
+}

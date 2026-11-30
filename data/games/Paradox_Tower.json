@@ -1,0 +1,17 @@
+{
+    "name": "Paradox Tower",
+    "steamStoreAppId": "4142360",
+    "aiFlags": {
+        "art": "human",
+        "code": "human",
+        "marketing": "human",
+        "sound": "human",
+        "translation": "human",
+        "voice": "human",
+        "writing": "human"
+    },
+    "sources": [
+        "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+        "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+    ]
+}
