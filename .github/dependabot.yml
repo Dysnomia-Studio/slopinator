@@ -1,20 +1,22 @@
 version: 2
-registries:
-  npm-github:
-    type: npm-registry
-    url: https://npm.pkg.github.com
-    token: ${{ secrets.GHP_TOKEN }}
-
 updates:
   - package-ecosystem: "github-actions"
-    target-branch: "develop"
     directory: "/"
-    registries: "*"
     schedule:
       interval: "monthly"
-  - package-ecosystem: "npm"
-    target-branch: "develop"
+
+  - package-ecosystem: npm
     directory: "/"
-    registries: "*"
     schedule:
-      interval: "monthly"
+      interval: monthly
+    cooldown:
+      default-days: 3
+    groups:
+      versions:
+        applies-to: version-updates
+        patterns:
+          - "*"
+      security:
+        applies-to: security-updates
+        patterns:
+          - "*"
