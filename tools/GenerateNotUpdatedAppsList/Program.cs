@@ -6,7 +6,7 @@ const int BatchSize = 100;
 const int MaxAttempts = 3;
 
 List<uint> appIds = JsonSerializer.Deserialize<List<uint>>(await File.ReadAllTextAsync("steam_app_before_gpt.json"))!;
-appIds = appIds.ToList();
+appIds = appIds.Shuffle().ToList();
 Console.WriteLine($"Found {appIds.Count} app ids.");
 
 var client = new SteamClient();
@@ -71,6 +71,10 @@ foreach (var batch in appIds.Chunk(BatchSize)) {
 
     Console.WriteLine($"{done} data queried, {lastUpdate.Count} with a public branch date, {appIds.Count - done} remaining.");
 
+    await File.WriteAllTextAsync("lastupdates.json",
+        JsonSerializer.Serialize(lastUpdate.OrderBy(kv => kv.Key).ToDictionary(), new JsonSerializerOptions { WriteIndented = true })
+    );
+
     await Task.Delay(1000);
 }
 
@@ -78,7 +82,7 @@ client.Disconnect();
 running = false;
 
 await File.WriteAllTextAsync("lastupdates.json",
-    JsonSerializer.Serialize(lastUpdate, new JsonSerializerOptions { WriteIndented = true })
+    JsonSerializer.Serialize(lastUpdate.OrderBy(kv => kv.Key).ToDictionary(), new JsonSerializerOptions { WriteIndented = true })
 );
 Console.WriteLine($"Saved {lastUpdate.Count} entries to lastupdates.json");
 
