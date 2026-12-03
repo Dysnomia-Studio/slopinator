@@ -1,0 +1,16 @@
+{
+    "name": "dirtbag MAHJONG",
+    "steamStoreAppId": "3488460",
+    "aiFlags": {
+        "art": "human",
+        "code": "human",
+        "marketing": "human",
+        "sound": "human",
+        "translation": "human",
+        "voice": "human",
+        "writing": "human"
+    },
+    "sources": [
+        "https://bsky.app/profile/weindies.org/post/3n2cbyzre6c2f"
+    ]
+}
