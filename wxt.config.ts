@@ -22,5 +22,10 @@ export default defineConfig({
       }
     ],
     permissions: ['storage'],
+    zip: {
+      exclude: [
+        'data/'
+      ]
+    }
   }
 });
