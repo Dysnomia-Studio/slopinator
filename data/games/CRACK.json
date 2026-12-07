@@ -1,0 +1,16 @@
+{
+    "name": "CRACK",
+    "steamStoreAppId": "4312190",
+    "aiFlags": {
+        "art": "human",
+        "code": "human",
+        "marketing": "human",
+        "sound": "human",
+        "translation": "human",
+        "voice": "human",
+        "writing": "human"
+    },
+    "sources": [
+        "https://newsletter.gamediscover.co/p/is-crack-the-future-of-small-footprint"
+    ]
+}
