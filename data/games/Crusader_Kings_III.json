@@ -1,0 +1,16 @@
+{
+    "name": "Crusader Kings III",
+    "steamStoreAppId": "1158310",
+    "aiFlags": {
+        "art": "unknown",
+        "code": "unknown",
+        "marketing": "unknown",
+        "sound": "unknown",
+        "translation": "unknown",
+        "voice": "unknown",
+        "writing": "ai"
+    },
+    "sources": [
+        "https://www.verticalslice.news/paradox-shows-steams-generative-ai-disclosure-policy-is-not-fit-for-purpose/"
+    ]
+}
