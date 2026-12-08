@@ -1,0 +1,17 @@
+{
+    "name": "Stellaris",
+    "steamStoreAppId": "281990",
+    "aiFlags": {
+        "art": "ai",
+        "code": "ai",
+        "marketing": "unknown",
+        "sound": "unknown",
+        "translation": "unknown",
+        "voice": "ai",
+        "writing": "ai"
+    },
+    "sources": [
+        "https://store.steampowered.com/app/281990/Stellaris/",
+        "https://forum.paradoxplaza.com/forum/developer-diary/stellaris-dev-diary-444-ai-usage-in-stellaris.1954479/"
+    ]
+}
