@@ -1,0 +1,17 @@
+{
+    "name": "Europa Universalis V",
+    "steamStoreAppId": "3450310",
+    "aiFlags": {
+        "art": "ai",
+        "code": "ai",
+        "marketing": "unknown",
+        "sound": "unknown",
+        "translation": "unknown",
+        "voice": "unknown",
+        "writing": "unknown"
+    },
+    "sources": [
+        "https://store.steampowered.com/app/3450310/Europa_Universalis_V/",
+        "https://forum.paradoxplaza.com/forum/developer-diary/tinto-and-our-use-of-ai.1954531/"
+    ]
+}
