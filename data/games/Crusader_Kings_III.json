@@ -3,7 +3,7 @@
     "steamStoreAppId": "1158310",
     "aiFlags": {
         "art": "unknown",
-        "code": "unknown",
+        "code": "ai",
         "marketing": "unknown",
         "sound": "unknown",
         "translation": "unknown",
@@ -11,6 +11,7 @@
         "writing": "ai"
     },
     "sources": [
-        "https://www.verticalslice.news/paradox-shows-steams-generative-ai-disclosure-policy-is-not-fit-for-purpose/"
+        "https://www.verticalslice.news/paradox-shows-steams-generative-ai-disclosure-policy-is-not-fit-for-purpose/",
+        "https://forum.paradoxplaza.com/forum/threads/regarding-events-in-silk-silver.1953146/"
     ]
 }
