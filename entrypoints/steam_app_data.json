@@ -258,6 +258,16 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "281990": {
+        "art": 5,
+        "code": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/app/281990/Stellaris/",
+            "https://forum.paradoxplaza.com/forum/developer-diary/stellaris-dev-diary-444-ai-usage-in-stellaris.1954479/"
+        ]
+    },
     "284260": {
         "art": 1,
         "code": 1,
@@ -699,6 +709,15 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "529340": {
+        "art": 5,
+        "code": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/app/529340/Victoria_3/",
+            "https://forum.paradoxplaza.com/forum/threads/ai-usage-in-victoria-3.1954498/"
         ]
     },
     "533260": {
@@ -1691,9 +1710,11 @@
         ]
     },
     "1158310": {
+        "code": 5,
         "writing": 5,
         "sources": [
-            "https://www.verticalslice.news/paradox-shows-steams-generative-ai-disclosure-policy-is-not-fit-for-purpose/"
+            "https://www.verticalslice.news/paradox-shows-steams-generative-ai-disclosure-policy-is-not-fit-for-purpose/",
+            "https://forum.paradoxplaza.com/forum/threads/regarding-events-in-silk-silver.1953146/"
         ]
     },
     "1166780": {
@@ -6747,6 +6768,14 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
         ]
     },
+    "3450310": {
+        "art": 5,
+        "code": 5,
+        "sources": [
+            "https://store.steampowered.com/app/3450310/Europa_Universalis_V/",
+            "https://forum.paradoxplaza.com/forum/developer-diary/tinto-and-our-use-of-ai.1954531/"
+        ]
+    },
     "3458180": {
         "art": 1,
         "code": 1,
@@ -11476,6 +11505,13 @@
         "sources": [
             "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "4920230": {
+        "art": 5,
+        "code": 5,
+        "sources": [
+            "https://forum.paradoxplaza.com/forum/developer-diary/how-we-use-ai.1954525/"
         ]
     },
     "4934940": {
