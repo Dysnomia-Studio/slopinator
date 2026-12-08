@@ -1,0 +1,17 @@
+{
+    "name": "Victoria 3",
+    "steamStoreAppId": "529340",
+    "aiFlags": {
+        "art": "ai",
+        "code": "ai",
+        "marketing": "unknown",
+        "sound": "unknown",
+        "translation": "unknown",
+        "voice": "unknown",
+        "writing": "ai"
+    },
+    "sources": [
+        "https://store.steampowered.com/app/529340/Victoria_3/",
+        "https://forum.paradoxplaza.com/forum/threads/ai-usage-in-victoria-3.1954498/"
+    ]
+}
