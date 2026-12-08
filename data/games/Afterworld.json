@@ -1,0 +1,16 @@
+{
+    "name": "Afterworld",
+    "steamStoreAppId": "4920230",
+    "aiFlags": {
+        "art": "ai",
+        "code": "ai",
+        "marketing": "unknown",
+        "sound": "unknown",
+        "translation": "unknown",
+        "voice": "unknown",
+        "writing": "unknown"
+    },
+    "sources": [
+        "https://forum.paradoxplaza.com/forum/developer-diary/how-we-use-ai.1954525/"
+    ]
+}
