@@ -1,0 +1,17 @@
+{
+    "name": "Age of Wonders 4",
+    "steamStoreAppId": "1669000",
+    "aiFlags": {
+        "art": "unknown",
+        "code": "ai",
+        "marketing": "unknown",
+        "sound": "unknown",
+        "translation": "unknown",
+        "voice": "unknown",
+        "writing": "ai"
+    },
+    "sources": [
+        "https://store.steampowered.com/app/1669000/Age_of_Wonders_4/",
+        "https://forum.paradoxplaza.com/forum/threads/use-of-ai-in-age-of-wonders-4.1954500/?prdxDevPosts=1"
+    ]
+}
