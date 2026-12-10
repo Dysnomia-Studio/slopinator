@@ -1,0 +1,16 @@
+{
+    "name": "Paper Shredder",
+    "steamStoreAppId": "4894750",
+    "aiFlags": {
+        "art": "unknown",
+        "code": "unknown",
+        "marketing": "ai",
+        "sound": "unknown",
+        "translation": "ai",
+        "voice": "unknown",
+        "writing": "unknown"
+    },
+    "sources": [
+        "https://store.steampowered.com/app/4894750/Paper_Shredder/"
+    ]
+}
