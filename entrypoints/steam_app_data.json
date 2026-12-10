@@ -560,6 +560,14 @@
             "https://store.steampowered.com/app/392160/X4_Foundations/"
         ]
     },
+    "394360": {
+        "code": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/",
+            "https://forum.paradoxplaza.com/forum/threads/studio-gold-update-where-we-stand-on-ai.1954657/?prdxDevPosts=1"
+        ]
+    },
     "398940": {
         "art": 1,
         "code": 1,
@@ -2583,6 +2591,14 @@
         "writing": 1,
         "sources": [
             "https://aftermath.site/video-games-no-ai/"
+        ]
+    },
+    "1669000": {
+        "code": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/app/1669000/Age_of_Wonders_4/",
+            "https://forum.paradoxplaza.com/forum/threads/use-of-ai-in-age-of-wonders-4.1954500/?prdxDevPosts=1"
         ]
     },
     "1670810": {
@@ -11420,6 +11436,13 @@
         "sources": [
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+        ]
+    },
+    "4894750": {
+        "marketing": 5,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/app/4894750/Paper_Shredder/"
         ]
     },
     "4901140": {
