@@ -1,0 +1,17 @@
+{
+    "name": "Hearts of Iron IV",
+    "steamStoreAppId": "394360",
+    "aiFlags": {
+        "art": "unknown",
+        "code": "ai",
+        "marketing": "unknown",
+        "sound": "unknown",
+        "translation": "unknown",
+        "voice": "unknown",
+        "writing": "ai"
+    },
+    "sources": [
+        "https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/",
+        "https://forum.paradoxplaza.com/forum/threads/studio-gold-update-where-we-stand-on-ai.1954657/?prdxDevPosts=1"
+    ]
+}
