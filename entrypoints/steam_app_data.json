@@ -4531,6 +4531,18 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
         ]
     },
+    "2715540": {
+        "art": 1,
+        "code": 1,
+        "marketing": 1,
+        "sound": 1,
+        "translation": 1,
+        "voice": 1,
+        "writing": 1,
+        "sources": [
+            "https://kotaku.com/star-wars-knights-of-the-old-republic-dev-on-genai-we-love-droids-but-we-dont-use-ai-2001008523"
+        ]
+    },
     "2720230": {
         "art": 1,
         "code": 1,
@@ -9476,6 +9488,18 @@
         "sources": [
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+        ]
+    },
+    "4245560": {
+        "art": 1,
+        "code": 1,
+        "marketing": 1,
+        "sound": 1,
+        "translation": 1,
+        "voice": 1,
+        "writing": 1,
+        "sources": [
+            "https://kotaku.com/spyro-a-realm-beyond-used-no-generative-ai-in-development-were-hand-wittled-2001007105"
         ]
     },
     "4247760": {
