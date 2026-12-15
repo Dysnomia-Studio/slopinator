@@ -1,0 +1,16 @@
+{
+    "name": "STAR WARS: Knights of the Old Republic Remake™",
+    "steamStoreAppId": "2715540",
+    "aiFlags": {
+        "art": "human",
+        "code": "human",
+        "marketing": "human",
+        "sound": "human",
+        "translation": "human",
+        "voice": "human",
+        "writing": "human"
+    },
+    "sources": [
+        "https://kotaku.com/star-wars-knights-of-the-old-republic-dev-on-genai-we-love-droids-but-we-dont-use-ai-2001008523"
+    ]
+}
