@@ -1,0 +1,16 @@
+{
+    "name": "Spyro™: A Realm Beyond",
+    "steamStoreAppId": "4245560",
+    "aiFlags": {
+        "art": "human",
+        "code": "human",
+        "marketing": "human",
+        "sound": "human",
+        "translation": "human",
+        "voice": "human",
+        "writing": "human"
+    },
+    "sources": [
+        "https://kotaku.com/spyro-a-realm-beyond-used-no-generative-ai-in-development-were-hand-wittled-2001007105"
+    ]
+}
