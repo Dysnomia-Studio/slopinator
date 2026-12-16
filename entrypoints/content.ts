@@ -278,6 +278,16 @@ async function setFrontPageCarouselBadges() {
 	}
 }
 
+async function setFrontPageListsBadges() {
+	const itemsList = document.querySelectorAll('.home_tabs_columns .tab_content_items a');
+	for (const item of itemsList) {
+		const titleLink = item as HTMLAnchorElement;
+		const badgesListParent = item;
+
+		setContainerBadges(titleLink, badgesListParent, item as HTMLElement, true, 'background: #000000CC; display: inline-block; padding: 5px; position: absolute; right: 0; top: 0; z-index: 1000;');
+	}
+}
+
 // Daily deals, personal calendar, ...
 async function setPageCarouselBadges() {
 	const itemsList = document.querySelectorAll('.carousel__slide .Panel.Focusable a:not(div[popover=\'manual\'] a)');
@@ -309,6 +319,7 @@ const tasks: { [key: string]: () => Promise<void> } = {
 	'setSaleListOuterContainerBadges': setSaleListOuterContainerBadges,
 	'setSaleSectionContainerBadges': setSaleSectionContainerBadges,
 	'setFrontPageCarouselBadges': setFrontPageCarouselBadges,
+	'setFrontPageListsBadges': setFrontPageListsBadges,
 	'setPageCarouselBadges': setPageCarouselBadges,
 	'setPersonalCalendarPageBadges': setPersonalCalendarPageBadges,
 };
