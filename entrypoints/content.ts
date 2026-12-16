@@ -280,7 +280,11 @@ async function setFrontPageCarouselBadges() {
 		const titleLink = item as HTMLAnchorElement;
 		const badgesListParent = titleLink.querySelector('.app_name')?.parentNode;
 
-		setContainerBadges(titleLink, badgesListParent, item.querySelector('.capsule') as HTMLElement, true, 'display: inline-block; margin-bottom: 5px');
+		if (badgesListParent) {
+			setContainerBadges(titleLink, badgesListParent, item.querySelector('.capsule') as HTMLElement, true, 'display: inline-block; margin-bottom: 5px');
+		} else {
+			setContainerBadges(titleLink, titleLink, titleLink as HTMLElement, true, 'background: #000000CC; display: inline-block; padding: 5px; position: absolute; right: 0; top: 0; z-index: 1000;');
+		}
 	}
 }
 
