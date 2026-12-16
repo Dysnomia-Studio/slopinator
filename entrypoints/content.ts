@@ -237,8 +237,20 @@ async function setContainerBadges(titleLink: HTMLAnchorElement | null, aiBadgesL
 }
 
 async function setSaleSectionContainerBadges() {
-	const largeContainersList = document.querySelectorAll('.SaleSectionContainer.center_row_trgt.ItemCount_1');
-	for (const item of largeContainersList) {
+	const saleSectionContainer2_3Items = [
+		...document.querySelectorAll('.SaleSectionContainer.center_row_trgt.ItemCount_4 a:not(div[popover=\'manual\'] a):not(.carousel a)'),
+		...document.querySelectorAll('.SaleSectionContainer.center_row_trgt.ItemCount_3 a:not(div[popover=\'manual\'] a):not(.carousel a)'),
+		...document.querySelectorAll('.SaleSectionContainer.center_row_trgt.ItemCount_2 a:not(div[popover=\'manual\'] a):not(.carousel a)'),
+	];
+	for (const item of saleSectionContainer2_3Items) {
+		const titleLink = item as HTMLAnchorElement;
+		const badgesListParent = titleLink;
+
+		setContainerBadges(titleLink, badgesListParent, item as HTMLElement, true, 'background: #000000CC; display: inline-block; padding: 5px; position: absolute; right: 0; top: 0; z-index: 1000;');
+	}
+
+	const saleSectionContainers1Item = document.querySelectorAll('.SaleSectionContainer.center_row_trgt.ItemCount_1:not(.carousel div)');
+	for (const item of saleSectionContainers1Item) {
 		const titleLink = item.querySelector('a');
 		const badgesListParent = item.querySelector('.StoreSaleWidgetShortDesc')?.parentNode;
 
@@ -246,13 +258,13 @@ async function setSaleSectionContainerBadges() {
 	}
 }
 
-async function setStoreSaleWidgetOuterContainerBadges() {
-	const itemsList = document.querySelectorAll('.StoreSaleWidgetOuterContainer div div div:nth-child(2)');
+async function setSaleListOuterContainerBadges() {
+	const itemsList = document.querySelectorAll('.sale_item_browser .StoreSaleWidgetOuterContainer');
 	for (const item of itemsList) {
 		const titleLink = item.querySelector('a');
-		const badgesListParent = titleLink?.parentNode;
+		const badgesListParent = item;
 
-		setContainerBadges(titleLink, badgesListParent, item as HTMLElement, false, 'margin-left: 15px');
+		setContainerBadges(titleLink, badgesListParent, item as HTMLElement, true, 'background: #000000CC; display: inline-block; padding: 5px; position: absolute; right: 0; top: 0; z-index: 1000;');
 	}
 }
 
@@ -268,7 +280,7 @@ async function setFrontPageCarouselBadges() {
 
 // Daily deals, personal calendar, ...
 async function setPageCarouselBadges() {
-	const itemsList = document.querySelectorAll('.carousel__slide .Panel.Focusable a');
+	const itemsList = document.querySelectorAll('.carousel__slide .Panel.Focusable a:not(div[popover=\'manual\'] a)');
 	for (const item of itemsList) {
 		const titleLink = item as HTMLAnchorElement;
 		const parent = item;
@@ -294,8 +306,8 @@ async function setPersonalCalendarPageBadges() {
 const currentlyRunningTasks: { [key: string]: boolean } = {};
 const tasks: { [key: string]: () => Promise<void> } = {
 	'setSteamSearchResultsBadges': setSteamSearchResultsBadges,
+	'setSaleListOuterContainerBadges': setSaleListOuterContainerBadges,
 	'setSaleSectionContainerBadges': setSaleSectionContainerBadges,
-	'setStoreSaleWidgetOuterContainerBadges': setStoreSaleWidgetOuterContainerBadges,
 	'setFrontPageCarouselBadges': setFrontPageCarouselBadges,
 	'setPageCarouselBadges': setPageCarouselBadges,
 	'setPersonalCalendarPageBadges': setPersonalCalendarPageBadges,
