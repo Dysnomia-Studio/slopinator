@@ -176,8 +176,14 @@ async function setSteamStorePageBadges() {
 	aiInfoRoot.style = 'margin-right: 3px;';
 	aiInfoRoot.append(aiBadgesList);
 
-	document.querySelector('.apphub_OtherSiteInfo')?.prepend(aiInfoRoot);
-	document.querySelector('.apphub_OtherSiteInfo')?.prepend(aiInfoDetails);
+	const otherSiteInfo = document.querySelector('.apphub_OtherSiteInfo');
+	if (otherSiteInfo && getComputedStyle(otherSiteInfo).display !== 'none') {
+		otherSiteInfo?.prepend(aiInfoRoot);
+		otherSiteInfo?.prepend(aiInfoDetails);
+	} else {
+		document.querySelector('#appHubAppName_responsive')?.prepend(aiInfoRoot, document.createElement('br'));
+		document.querySelector('#appHubAppName_responsive')?.prepend(aiInfoDetails);
+	}
 }
 
 async function setSteamSearchResultsBadges() {
