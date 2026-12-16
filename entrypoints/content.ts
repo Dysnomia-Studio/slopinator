@@ -297,6 +297,15 @@ async function setFrontPageListsBadges() {
 		setContainerBadges(titleLink, badgesListParent, item as HTMLElement, true, 'background: #000000CC; display: inline-block; padding: 5px; position: absolute; right: 0; top: 0; z-index: 1000;');
 	}
 }
+async function setFrontPageSalesCapsulesBadges() {
+	const itemsList = document.querySelectorAll('.home_discounts_ctn a.sale_capsule');
+	for (const item of itemsList) {
+		const titleLink = item as HTMLAnchorElement;
+		const badgesListParent = item;
+
+		setContainerBadges(titleLink, badgesListParent, item as HTMLElement, true, 'background: #000000CC; display: inline-block; padding: 5px; position: absolute; right: 0; top: 0; z-index: 1000;');
+	}
+}
 
 // Daily deals, personal calendar, ...
 async function setPageCarouselBadges() {
@@ -330,6 +339,7 @@ const tasks: { [key: string]: () => Promise<void> } = {
 	'setSaleSectionContainerBadges': setSaleSectionContainerBadges,
 	'setFrontPageCarouselBadges': setFrontPageCarouselBadges,
 	'setFrontPageListsBadges': setFrontPageListsBadges,
+	'setFrontPageSalesCapsulesBadges': setFrontPageSalesCapsulesBadges,
 	'setPageCarouselBadges': setPageCarouselBadges,
 	'setPersonalCalendarPageBadges': setPersonalCalendarPageBadges,
 };
