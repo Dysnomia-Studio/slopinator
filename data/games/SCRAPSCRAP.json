@@ -1,0 +1,16 @@
+{
+    "name": "SCRAPSCRAP",
+    "steamStoreAppId": "5279840",
+    "aiFlags": {
+        "art": "human",
+        "code": "unknown",
+        "marketing": "unknown",
+        "sound": "human",
+        "translation": "ai",
+        "voice": "unknown",
+        "writing": "unknown"
+    },
+    "sources": [
+        "https://store.steampowered.com/app/5279840/SCRAPSCRAP/"
+    ]
+}
