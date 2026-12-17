@@ -1,0 +1,16 @@
+{
+    "name": "10 Million Pixels",
+    "steamStoreAppId": "4738100",
+    "aiFlags": {
+        "art": "unknown",
+        "code": "unknown",
+        "marketing": "unknown",
+        "sound": "unknown",
+        "translation": "ai",
+        "voice": "unknown",
+        "writing": "unknown"
+    },
+    "sources": [
+        "https://store.steampowered.com/app/4738100/10_Million_Pixels/"
+    ]
+}
