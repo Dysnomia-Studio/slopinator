@@ -2118,6 +2118,18 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
+    "1459800": {
+        "art": 1,
+        "code": 1,
+        "marketing": 1,
+        "sound": 1,
+        "translation": 1,
+        "voice": 1,
+        "writing": 1,
+        "sources": [
+            "https://steamcommunity.com/app/1459800/discussions/0/362140428371272690/"
+        ]
+    },
     "1464220": {
         "art": 1,
         "code": 1,
@@ -6052,6 +6064,18 @@
         "sources": [
             "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
+        ]
+    },
+    "3216520": {
+        "art": 1,
+        "code": 1,
+        "marketing": 1,
+        "sound": 1,
+        "translation": 1,
+        "voice": 1,
+        "writing": 1,
+        "sources": [
+            "https://steamcommunity.com/app/3216520/discussions/0/562550517080791691/"
         ]
     },
     "3217090": {
@@ -10787,6 +10811,12 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
+    "4668220": {
+        "marketing": 5,
+        "sources": [
+            "https://store.steampowered.com/app/4668220/Farm_Factory_Simulator/"
+        ]
+    },
     "4673060": {
         "sound": 5,
         "translation": 5,
@@ -11058,6 +11088,12 @@
         "writing": 1,
         "sources": [
             "https://bsky.app/starter-pack/did:plc:awzktsjgx2irvp3lswzgx2cl/3muwoqu6xgf2o"
+        ]
+    },
+    "4738100": {
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/app/4738100/10_Million_Pixels/"
         ]
     },
     "4738330": {
@@ -12043,6 +12079,14 @@
             "https://store.steampowered.com/app/5275590/Dirt_Town/"
         ]
     },
+    "5279840": {
+        "art": 1,
+        "sound": 1,
+        "translation": 5,
+        "sources": [
+            "https://store.steampowered.com/app/5279840/SCRAPSCRAP/"
+        ]
+    },
     "5294850": {
         "art": 1,
         "code": 1,
@@ -12092,6 +12136,18 @@
         "voice": 5,
         "sources": [
             "https://store.steampowered.com/app/5378110/One_More_Lawn/"
+        ]
+    },
+    "5427110": {
+        "art": 5,
+        "code": 5,
+        "marketing": 5,
+        "sound": 5,
+        "translation": 5,
+        "voice": 5,
+        "writing": 5,
+        "sources": [
+            "https://store.steampowered.com/app/5427110/Lost_Bitcoin/"
         ]
     },
     "5442050": {
