@@ -210,7 +210,7 @@ async function setSteamSearchResultsBadges() {
 	}
 }
 
-async function setContainerBadges(titleLink: HTMLAnchorElement | null, aiBadgesListParent: ParentNode | null | undefined, parent: HTMLElement, prepend: boolean, additionalStyles?: string) {
+async function setContainerBadges(titleLink: HTMLAnchorElement | null, aiBadgesListParent: ParentNode | null | undefined, parent: HTMLElement | null, prepend: boolean, additionalStyles?: string) {
 	if (!aiBadgesListParent || aiBadgesListParent?.querySelector('.ai-badges-list')) {
 		return;
 	}
@@ -239,7 +239,9 @@ async function setContainerBadges(titleLink: HTMLAnchorElement | null, aiBadgesL
 		aiBadgesListParent.append(aiBadgesList);
 	}
 
-	await greyOutIfNeeded(parent, appId);
+	if (parent) {
+		await greyOutIfNeeded(parent, appId);
+	}
 }
 
 async function setSaleSectionContainerBadges() {
@@ -283,7 +285,13 @@ async function setFrontPageCarouselBadges() {
 		if (badgesListParent) {
 			setContainerBadges(titleLink, badgesListParent, item.querySelector('.capsule') as HTMLElement, true, 'display: inline-block; margin-bottom: 5px');
 		} else {
-			setContainerBadges(titleLink, titleLink, titleLink as HTMLElement, true, 'background: #000000CC; display: inline-block; padding: 5px; position: absolute; right: 0; top: 0; z-index: 1000;');
+			let parent = titleLink as HTMLElement | null;
+			let titleParentNode = titleLink.parentNode as HTMLElement | null;
+			if (titleParentNode?.classList?.contains('hero_capsule')) {
+				parent = null;
+			}
+
+			setContainerBadges(titleLink, titleLink, parent, true, 'background: #000000CC; display: inline-block; padding: 5px; position: absolute; right: 0; top: 0; z-index: 1000;');
 		}
 	}
 }
