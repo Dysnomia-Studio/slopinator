@@ -1,0 +1,16 @@
+{
+    "name": "Fakutori",
+    "steamStoreAppId": "1459800",
+    "aiFlags": {
+        "art": "human",
+        "code": "human",
+        "marketing": "human",
+        "sound": "human",
+        "translation": "human",
+        "voice": "human",
+        "writing": "human"
+    },
+    "sources": [
+        "https://steamcommunity.com/app/1459800/discussions/0/362140428371272690/"
+    ]
+}
