@@ -1,0 +1,16 @@
+{
+    "name": "Lost Bitcoin",
+    "steamStoreAppId": "5427110",
+    "aiFlags": {
+        "art": "ai",
+        "code": "ai",
+        "marketing": "ai",
+        "sound": "ai",
+        "translation": "ai",
+        "voice": "ai",
+        "writing": "ai"
+    },
+    "sources": [
+        "https://store.steampowered.com/app/5427110/Lost_Bitcoin/"
+    ]
+}
