@@ -306,7 +306,10 @@ async function setFrontPageListsBadges() {
 	}
 }
 async function setFrontPageSalesCapsulesBadges() {
-	const itemsList = document.querySelectorAll('.home_discounts_ctn a.sale_capsule');
+	const itemsList = [
+		...document.querySelectorAll('.home_discounts_ctn a.sale_capsule'),
+		...document.querySelectorAll('.home_morefeatured_ctn a.sale_capsule'),
+	];
 	for (const item of itemsList) {
 		const titleLink = item as HTMLAnchorElement;
 		const badgesListParent = item;
