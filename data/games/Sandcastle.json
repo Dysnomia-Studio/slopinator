@@ -1,0 +1,16 @@
+{
+    "name": "Sandcastle",
+    "steamStoreAppId": "3216520",
+    "aiFlags": {
+        "art": "human",
+        "code": "human",
+        "marketing": "human",
+        "sound": "human",
+        "translation": "human",
+        "voice": "human",
+        "writing": "human"
+    },
+    "sources": [
+        "https://steamcommunity.com/app/3216520/discussions/0/562550517080791691/"
+    ]
+}
