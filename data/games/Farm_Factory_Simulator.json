@@ -1,0 +1,16 @@
+{
+    "name": "Farm Factory Simulator",
+    "steamStoreAppId": "4668220",
+    "aiFlags": {
+        "art": "unknown",
+        "code": "unknown",
+        "marketing": "ai",
+        "sound": "unknown",
+        "translation": "unknown",
+        "voice": "unknown",
+        "writing": "unknown"
+    },
+    "sources": [
+        "https://store.steampowered.com/app/4668220/Farm_Factory_Simulator/"
+    ]
+}
