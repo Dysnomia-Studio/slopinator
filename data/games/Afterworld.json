@@ -4,13 +4,14 @@
     "aiFlags": {
         "art": "ai",
         "code": "ai",
-        "marketing": "unknown",
-        "sound": "unknown",
-        "translation": "unknown",
-        "voice": "unknown",
-        "writing": "unknown"
+        "marketing": "warning",
+        "sound": "warning",
+        "translation": "warning",
+        "voice": "warning",
+        "writing": "warning"
     },
     "sources": [
-        "https://forum.paradoxplaza.com/forum/developer-diary/how-we-use-ai.1954525/"
+        "https://forum.paradoxplaza.com/forum/developer-diary/how-we-use-ai.1954525/",
+        "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
     ]
 }

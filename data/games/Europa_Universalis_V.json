@@ -4,14 +4,15 @@
     "aiFlags": {
         "art": "ai",
         "code": "ai",
-        "marketing": "unknown",
-        "sound": "unknown",
-        "translation": "unknown",
-        "voice": "unknown",
-        "writing": "unknown"
+        "marketing": "warning",
+        "sound": "warning",
+        "translation": "warning",
+        "voice": "warning",
+        "writing": "warning"
     },
     "sources": [
         "https://store.steampowered.com/app/3450310/Europa_Universalis_V/",
-        "https://forum.paradoxplaza.com/forum/developer-diary/tinto-and-our-use-of-ai.1954531/"
+        "https://forum.paradoxplaza.com/forum/developer-diary/tinto-and-our-use-of-ai.1954531/",
+        "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
     ]
 }

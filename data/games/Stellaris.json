@@ -4,14 +4,15 @@
     "aiFlags": {
         "art": "ai",
         "code": "ai",
-        "marketing": "unknown",
-        "sound": "unknown",
-        "translation": "unknown",
+        "marketing": "warning",
+        "sound": "warning",
+        "translation": "warning",
         "voice": "ai",
         "writing": "ai"
     },
     "sources": [
         "https://store.steampowered.com/app/281990/Stellaris/",
-        "https://forum.paradoxplaza.com/forum/developer-diary/stellaris-dev-diary-444-ai-usage-in-stellaris.1954479/"
+        "https://forum.paradoxplaza.com/forum/developer-diary/stellaris-dev-diary-444-ai-usage-in-stellaris.1954479/",
+        "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
     ]
 }

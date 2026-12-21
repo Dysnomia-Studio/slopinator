@@ -2,16 +2,17 @@
     "name": "Crusader Kings III",
     "steamStoreAppId": "1158310",
     "aiFlags": {
-        "art": "unknown",
+        "art": "warning",
         "code": "ai",
-        "marketing": "unknown",
-        "sound": "unknown",
-        "translation": "unknown",
-        "voice": "unknown",
+        "marketing": "warning",
+        "sound": "warning",
+        "translation": "warning",
+        "voice": "warning",
         "writing": "ai"
     },
     "sources": [
         "https://www.verticalslice.news/paradox-shows-steams-generative-ai-disclosure-policy-is-not-fit-for-purpose/",
-        "https://forum.paradoxplaza.com/forum/threads/regarding-events-in-silk-silver.1953146/"
+        "https://forum.paradoxplaza.com/forum/threads/regarding-events-in-silk-silver.1953146/",
+        "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
     ]
 }

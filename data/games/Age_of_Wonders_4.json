@@ -2,16 +2,17 @@
     "name": "Age of Wonders 4",
     "steamStoreAppId": "1669000",
     "aiFlags": {
-        "art": "unknown",
+        "art": "warning",
         "code": "ai",
-        "marketing": "unknown",
-        "sound": "unknown",
-        "translation": "unknown",
-        "voice": "unknown",
+        "marketing": "warning",
+        "sound": "warning",
+        "translation": "warning",
+        "voice": "warning",
         "writing": "ai"
     },
     "sources": [
         "https://store.steampowered.com/app/1669000/Age_of_Wonders_4/",
-        "https://forum.paradoxplaza.com/forum/threads/use-of-ai-in-age-of-wonders-4.1954500/?prdxDevPosts=1"
+        "https://forum.paradoxplaza.com/forum/threads/use-of-ai-in-age-of-wonders-4.1954500/?prdxDevPosts=1",
+        "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
     ]
 }

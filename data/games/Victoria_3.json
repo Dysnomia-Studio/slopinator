@@ -4,14 +4,15 @@
     "aiFlags": {
         "art": "ai",
         "code": "ai",
-        "marketing": "unknown",
-        "sound": "unknown",
-        "translation": "unknown",
-        "voice": "unknown",
+        "marketing": "warning",
+        "sound": "warning",
+        "translation": "warning",
+        "voice": "warning",
         "writing": "ai"
     },
     "sources": [
         "https://store.steampowered.com/app/529340/Victoria_3/",
-        "https://forum.paradoxplaza.com/forum/threads/ai-usage-in-victoria-3.1954498/"
+        "https://forum.paradoxplaza.com/forum/threads/ai-usage-in-victoria-3.1954498/",
+        "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
     ]
 }
