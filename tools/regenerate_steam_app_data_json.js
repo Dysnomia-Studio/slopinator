@@ -7,8 +7,14 @@ const GAMES_FOLDER = 'data/games/'
 const files = await fs.readdir(GAMES_FOLDER);
 const output = {};
 for (const file of files) {
-	const res = await fs.readFile(`data/games/${file}`);
+	const filePath = `data/games/${file}`;
+	if ((await fs.stat(filePath)).isDirectory()) {
+		continue;
+	}
+
+	const res = await fs.readFile(filePath);
 	const obj = JSON.parse(res);
+
 
 	if (!obj.steamStoreAppId) {
 		console.log(`${file} has no steamStoreAppId, skipping.`);
