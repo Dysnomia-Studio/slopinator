@@ -11,6 +11,18 @@
             "https://store.steampowered.com/publisher/valve"
         ]
     },
+    "9850": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=InnoGlow",
+            "https://store.steampowered.com/search/?developer=Stormregion",
+            "https://store.steampowered.com/developer/THQNordic"
+        ],
+        "publishers": []
+    },
     "13570": {
         "aiDisclosure": false,
         "socials": {

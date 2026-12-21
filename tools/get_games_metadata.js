@@ -19,6 +19,8 @@ function getLinkHrefIn(htmlText) {
 	return links;
 }
 
+const PUB_SEPARATOR = '<div class="grid_label">Publisher</div>';
+
 async function getMetadata(appId) {
 	const httpRes = await fetch('https://store.steampowered.com/app/' + appId + '/?l=english');
 	if (httpRes.status !== 200) {
@@ -28,8 +30,15 @@ async function getMetadata(appId) {
 
 	const html = await httpRes.text();
 
-	const devLinks = getLinkHrefIn(html.split('<div class="grid_label">Developer</div>')[1].split('<div class="grid_label">Publisher</div>')[0]);
-	const pubLinks = getLinkHrefIn(html.split('<div class="grid_label">Publisher</div>')[1].split('<div class="grid_label grid_date">')[0]);
+	let devLinks = [];
+	let pubLinks = [];
+	if(html.includes(PUB_SEPARATOR)) {
+		devLinks = getLinkHrefIn(html.split('<div class="grid_label">Developer</div>')[1].split(PUB_SEPARATOR)[0]);
+		pubLinks = getLinkHrefIn(html.split(PUB_SEPARATOR)[1].split('<div class="grid_label grid_date">')[0]);
+	} else {
+		devLinks = getLinkHrefIn(html.split('<div class="grid_label">Developer</div>')[1].split('<div class="grid_label grid_date">')[0]);
+	}
+
 	const hasDisclosure = html.includes('AI Generated Content Disclosure');
 	let bskyUrl = null;
 	if (html.includes(BSKY_PREFIX)) {
