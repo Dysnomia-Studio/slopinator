@@ -2001,6 +2001,18 @@
             "https://store.steampowered.com/publisher/wings"
         ]
     },
+    "1276590": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Harbored%20Games%20LLC"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Harbored%20Games%20LLC"
+        ]
+    },
     "1280930": {
         "aiDisclosure": false,
         "socials": {
@@ -2514,6 +2526,18 @@
         ],
         "publishers": [
             "https://store.steampowered.com/search/?publisher=NCrafters"
+        ]
+    },
+    "1507950": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=RoundTable%20Games%20Studio"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=RoundTable%20Games%20Studio"
         ]
     },
     "1532920": {
