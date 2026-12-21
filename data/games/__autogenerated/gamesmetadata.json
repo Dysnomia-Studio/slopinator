@@ -2625,6 +2625,18 @@
             "https://store.steampowered.com/publisher/stardock"
         ]
     },
+    "1582570": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/developer/tiredmoon"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Milpitians"
+        ]
+    },
     "1586260": {
         "aiDisclosure": false,
         "socials": {
