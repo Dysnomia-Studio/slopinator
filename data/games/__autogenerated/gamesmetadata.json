@@ -1311,6 +1311,18 @@
             "https://store.steampowered.com/publisher/impromptugames"
         ]
     },
+    "685230": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Xero%20TR-MMXZ"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Xitilon"
+        ]
+    },
     "704110": {
         "aiDisclosure": false,
         "socials": {
@@ -2157,6 +2169,18 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/pixeljam"
+        ]
+    },
+    "1184010": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/developer/greencgames"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/greencgames"
         ]
     },
     "1197260": {
@@ -10527,6 +10551,18 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/SmoketreeStudios"
+        ]
+    },
+    "4119950": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Playnova"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Playnova"
         ]
     },
     "4121560": {
