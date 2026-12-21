@@ -59,8 +59,9 @@ for (const appId of appIds) {
 		if (metadata !== null) {
 			gamesMetadata[appId] = metadata;
 		}
-		await new Promise((resolve) => setTimeout(resolve, 100));
+		await new Promise((resolve) => setTimeout(resolve, 250));
 	} catch (e) {
+		console.error(e);
 		break;
 	}
 
