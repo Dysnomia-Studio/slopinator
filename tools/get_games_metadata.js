@@ -4,12 +4,19 @@ const appIds = JSON.parse(await fs.readFile('tools/GenerateNotUpdatedAppsList/st
 appIds.sort(() => Math.random() < 0.5 ? 1 : -1); // Shuffle list
 
 function getLinkHrefIn(htmlText) {
-	let url = htmlText.split('href="')[1].split('"')[0];
+	const links = [];
+	const hrefSplit = htmlText.split('href="');
 
-	url = url.split('?snr')[0];
-	url = url.split('&snr')[0];
+	for (let i = 1; i < hrefSplit.length; i++) {
+		let url = hrefSplit[i].split('"')[0];
 
-	return url;
+		url = url.split('?snr')[0];
+		url = url.split('&snr')[0];
+
+		links.push(url);
+	}
+
+	return links;
 }
 
 async function getMetadata(appId) {
@@ -21,8 +28,8 @@ async function getMetadata(appId) {
 
 	const html = await httpRes.text();
 
-	const devLink = getLinkHrefIn(html.split('<div class="grid_label">Developer</div>')[1].split('<div class="grid_label">Publisher</div>')[0]);
-	const pubLink = getLinkHrefIn(html.split('<div class="grid_label">Publisher</div>')[1].split('<div class="grid_label grid_date">Release</div>')[0]);
+	const devLinks = getLinkHrefIn(html.split('<div class="grid_label">Developer</div>')[1].split('<div class="grid_label">Publisher</div>')[0]);
+	const pubLinks = getLinkHrefIn(html.split('<div class="grid_label">Publisher</div>')[1].split('<div class="grid_label grid_date">')[0]);
 	const hasDisclosure = html.includes('AI Generated Content Disclosure');
 	let bskyUrl = null;
 	if (html.includes(BSKY_PREFIX)) {
@@ -30,12 +37,12 @@ async function getMetadata(appId) {
 	} 
 
 	return {
-		developer: devLink,
-		publisher: pubLink,
 		aiDisclosure: hasDisclosure,
 		socials: {
 			bluesky: bskyUrl,
-		}
+		},
+		developers: devLinks,
+		publishers: pubLinks,
 	};
 }
 

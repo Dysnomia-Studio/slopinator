@@ -401,6 +401,22 @@
 	},
 	{
 		"name": "Digital Extremes",
+		"steamPage": "https://store.steampowered.com/developer/DigitalExtremes",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
+		"name": "Digital Extremes",
 		"steamPage": "https://store.steampowered.com/publisher/DigitalExtremes",
 		"aiFlags": {
 			"art": "human",
