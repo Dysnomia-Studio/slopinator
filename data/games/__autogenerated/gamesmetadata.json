@@ -133,6 +133,18 @@
             "https://store.steampowered.com/publisher/deepsilver"
         ]
     },
+    "71390": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/developer/Sega"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Sega"
+        ]
+    },
     "98100": {
         "aiDisclosure": false,
         "socials": {
@@ -849,6 +861,18 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/chequeredink"
+        ]
+    },
+    "455190": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Inclusion%20Studios"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Inclusion%20Studios"
         ]
     },
     "471810": {
@@ -2280,6 +2304,18 @@
             "https://store.steampowered.com/publisher/wings"
         ]
     },
+    "1274550": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Castiel"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/saindustry"
+        ]
+    },
     "1276590": {
         "aiDisclosure": false,
         "socials": {
@@ -2353,6 +2389,18 @@
             "https://store.steampowered.com/search/?publisher=D-CELL%20GAMES"
         ]
     },
+    "1296880": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Banger%20Chasers"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Banger%20Chasers"
+        ]
+    },
     "1299430": {
         "aiDisclosure": false,
         "socials": {
@@ -2391,6 +2439,18 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/redbarrels"
+        ]
+    },
+    "1305490": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=LetiGame"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=LetiGame"
         ]
     },
     "1310330": {
@@ -3012,6 +3072,18 @@
             "https://store.steampowered.com/publisher/GreyAlienGames"
         ]
     },
+    "1617270": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=FireTail"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=FireTail"
+        ]
+    },
     "1618380": {
         "aiDisclosure": true,
         "socials": {
@@ -3099,6 +3171,18 @@
             "https://store.steampowered.com/publisher/Team17"
         ]
     },
+    "1643710": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=CAAKUN"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=CAAKUN"
+        ]
+    },
     "1643800": {
         "aiDisclosure": false,
         "socials": {
@@ -3109,6 +3193,18 @@
         ],
         "publishers": [
             "https://store.steampowered.com/search/?publisher=Flip%20Alive%20Games"
+        ]
+    },
+    "1647860": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=One%20Man%20Studio%20for%20Games"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Slordef"
         ]
     },
     "1650860": {
@@ -3900,6 +3996,18 @@
         },
         "developers": [
             "https://store.steampowered.com/search/?developer=Kalpasoft"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/2leftthumbs"
+        ]
+    },
+    "2084300": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/curator/45526532"
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/2leftthumbs"
@@ -6664,6 +6772,18 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/punkcake"
+        ]
+    },
+    "3044070": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/developer/OZNASTUDIO"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/OZNASTUDIO"
         ]
     },
     "3045690": {
