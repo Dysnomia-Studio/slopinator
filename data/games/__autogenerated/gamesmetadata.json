@@ -460,6 +460,18 @@
             "https://store.steampowered.com/publisher/SMG"
         ]
     },
+    "320120": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=M%C3%A5rten%20Jonsson"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Playism"
+        ]
+    },
     "327060": {
         "aiDisclosure": false,
         "socials": {
@@ -470,6 +482,18 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/finji"
+        ]
+    },
+    "340950": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Backward%20pieS"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Backward%20pieS"
         ]
     },
     "348270": {
@@ -967,6 +991,18 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/chequeredink"
+        ]
+    },
+    "655600": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=ColloseusX"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/phatphrogstudio"
         ]
     },
     "662340": {
@@ -1572,6 +1608,18 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/kitfoxgames"
+        ]
+    },
+    "1025570": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Mega%20Tiny%20Studio"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Mega%20Tiny%20Studio"
         ]
     },
     "1029840": {
@@ -2185,6 +2233,18 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/stardock"
+        ]
+    },
+    "1361390": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Webyilmaz"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Webyilmaz"
         ]
     },
     "1371750": {
@@ -3894,6 +3954,19 @@
             "https://store.steampowered.com/publisher/GreyAlienGames"
         ]
     },
+    "2179450": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Farid%20Iberraken",
+            "https://store.steampowered.com/search/?developer=Farid%20Iberraken"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Farid%20Iberraken"
+        ]
+    },
     "2184220": {
         "aiDisclosure": false,
         "socials": {
@@ -4799,6 +4872,18 @@
         ],
         "publishers": [
             "https://store.steampowered.com/search/?publisher=Stratagem%20Blue"
+        ]
+    },
+    "2607510": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=SEKAI%20SCHOOL"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=SEKAI%20SCHOOL"
         ]
     },
     "2614840": {
