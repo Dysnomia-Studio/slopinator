@@ -1,29 +1,5 @@
 {
-    "13570": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "29900": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
-    "33220": {
         "art": 1,
         "code": 1,
         "marketing": 1,
@@ -102,42 +78,6 @@
             "https://store.steampowered.com/app/107410/Arma_3/"
         ]
     },
-    "113020": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
-    "205100": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
-    "206190": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "214700": {
         "art": 1,
         "code": 1,
@@ -150,43 +90,7 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
-    "223510": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "230410": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
-    "232430": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
-    "235600": {
         "art": 1,
         "code": 1,
         "marketing": 1,
@@ -261,11 +165,15 @@
     "281990": {
         "art": 5,
         "code": 5,
+        "marketing": 3,
+        "sound": 3,
+        "translation": 3,
         "voice": 5,
         "writing": 5,
         "sources": [
             "https://store.steampowered.com/app/281990/Stellaris/",
-            "https://forum.paradoxplaza.com/forum/developer-diary/stellaris-dev-diary-444-ai-usage-in-stellaris.1954479/"
+            "https://forum.paradoxplaza.com/forum/developer-diary/stellaris-dev-diary-444-ai-usage-in-stellaris.1954479/",
+            "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
         ]
     },
     "284260": {
@@ -393,9 +301,9 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "312630": {
@@ -443,7 +351,8 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/"
+            "https://aftermath.site/video-games-no-ai/",
+            "https://bsky.app/profile/greyalien.bsky.social/post/3mymhcugrmc2e"
         ]
     },
     "351340": {
@@ -551,7 +460,8 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/"
+            "https://aftermath.site/video-games-no-ai/",
+            "https://bsky.app/profile/greyalien.bsky.social/post/3mymhcugrmc2e"
         ]
     },
     "392160": {
@@ -561,11 +471,17 @@
         ]
     },
     "394360": {
+        "art": 3,
         "code": 5,
+        "marketing": 3,
+        "sound": 3,
+        "translation": 3,
+        "voice": 3,
         "writing": 5,
         "sources": [
             "https://store.steampowered.com/app/394360/Hearts_of_Iron_IV/",
-            "https://forum.paradoxplaza.com/forum/threads/studio-gold-update-where-we-stand-on-ai.1954657/?prdxDevPosts=1"
+            "https://forum.paradoxplaza.com/forum/threads/studio-gold-update-where-we-stand-on-ai.1954657/?prdxDevPosts=1",
+            "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
         ]
     },
     "398940": {
@@ -601,7 +517,8 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/"
+            "https://aftermath.site/video-games-no-ai/",
+            "https://bsky.app/profile/greyalien.bsky.social/post/3mymhcugrmc2e"
         ]
     },
     "452570": {
@@ -722,10 +639,15 @@
     "529340": {
         "art": 5,
         "code": 5,
+        "marketing": 3,
+        "sound": 3,
+        "translation": 3,
+        "voice": 3,
         "writing": 5,
         "sources": [
             "https://store.steampowered.com/app/529340/Victoria_3/",
-            "https://forum.paradoxplaza.com/forum/threads/ai-usage-in-victoria-3.1954498/"
+            "https://forum.paradoxplaza.com/forum/threads/ai-usage-in-victoria-3.1954498/",
+            "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
         ]
     },
     "533260": {
@@ -773,7 +695,8 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/"
+            "https://aftermath.site/video-games-no-ai/",
+            "https://bsky.app/profile/greyalien.bsky.social/post/3mymhcugrmc2e"
         ]
     },
     "578080": {
@@ -842,7 +765,8 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/"
+            "https://aftermath.site/video-games-no-ai/",
+            "https://bsky.app/profile/greyalien.bsky.social/post/3mymhcugrmc2e"
         ]
     },
     "628830": {
@@ -1178,18 +1102,6 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
-    "886070": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "893710": {
         "art": 1,
         "code": 1,
@@ -1216,18 +1128,6 @@
         ]
     },
     "917680": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
-    "918670": {
         "art": 1,
         "code": 1,
         "marketing": 1,
@@ -1374,18 +1274,6 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
-    "993780": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "993790": {
         "art": 1,
         "code": 1,
@@ -1395,7 +1283,8 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/"
+            "https://aftermath.site/video-games-no-ai/",
+            "https://bsky.app/profile/greyalien.bsky.social/post/3mymhcugrmc2e"
         ]
     },
     "996770": {
@@ -1446,18 +1335,6 @@
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
         ]
     },
-    "1009700": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "1022980": {
         "art": 1,
         "code": 1,
@@ -1471,18 +1348,6 @@
         ]
     },
     "1029840": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
-    "1035770": {
         "art": 1,
         "code": 1,
         "marketing": 1,
@@ -1657,18 +1522,6 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
-    "1126470": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "1128810": {
         "art": 1,
         "code": 1,
@@ -1718,11 +1571,17 @@
         ]
     },
     "1158310": {
+        "art": 3,
         "code": 5,
+        "marketing": 3,
+        "sound": 3,
+        "translation": 3,
+        "voice": 3,
         "writing": 5,
         "sources": [
             "https://www.verticalslice.news/paradox-shows-steams-generative-ai-disclosure-policy-is-not-fit-for-purpose/",
-            "https://forum.paradoxplaza.com/forum/threads/regarding-events-in-silk-silver.1953146/"
+            "https://forum.paradoxplaza.com/forum/threads/regarding-events-in-silk-silver.1953146/",
+            "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
         ]
     },
     "1166780": {
@@ -2020,7 +1879,8 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/"
+            "https://aftermath.site/video-games-no-ai/",
+            "https://bsky.app/profile/greyalien.bsky.social/post/3mymhcugrmc2e"
         ]
     },
     "1372320": {
@@ -2062,30 +1922,6 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
         ]
     },
-    "1425120": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
-    "1426890": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "1438450": {
         "art": 1,
         "code": 1,
@@ -2104,18 +1940,6 @@
         "writing": 5,
         "sources": [
             "https://store.steampowered.com/app/1447650/Space_Station_Designer/"
-        ]
-    },
-    "1448780": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "1459800": {
@@ -2315,18 +2139,6 @@
             "https://bsky.app/starter-pack/did:plc:awzktsjgx2irvp3lswzgx2cl/3muwoqu6xgf2o"
         ]
     },
-    "1532920": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "1534850": {
         "art": 1,
         "code": 1,
@@ -2350,18 +2162,6 @@
         "sources": [
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
-        ]
-    },
-    "1543750": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "1546310": {
@@ -2445,18 +2245,6 @@
         ]
     },
     "1605720": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
-    "1610700": {
         "art": 1,
         "code": 1,
         "marketing": 1,
@@ -2606,11 +2394,17 @@
         ]
     },
     "1669000": {
+        "art": 3,
         "code": 5,
+        "marketing": 3,
+        "sound": 3,
+        "translation": 3,
+        "voice": 3,
         "writing": 5,
         "sources": [
             "https://store.steampowered.com/app/1669000/Age_of_Wonders_4/",
-            "https://forum.paradoxplaza.com/forum/threads/use-of-ai-in-age-of-wonders-4.1954500/?prdxDevPosts=1"
+            "https://forum.paradoxplaza.com/forum/threads/use-of-ai-in-age-of-wonders-4.1954500/?prdxDevPosts=1",
+            "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
         ]
     },
     "1670810": {
@@ -2623,18 +2417,6 @@
         "writing": 1,
         "sources": [
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
-        ]
-    },
-    "1675920": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "1679210": {
@@ -2671,20 +2453,8 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
-        ]
-    },
-    "1700680": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
@@ -2750,18 +2520,6 @@
             "https://bsky.app/starter-pack/did:plc:awzktsjgx2irvp3lswzgx2cl/3muwoqu6xgf2o"
         ]
     },
-    "1747670": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "1756730": {
         "art": 1,
         "code": 1,
@@ -2779,18 +2537,6 @@
         "voice": 5,
         "sources": [
             "https://store.steampowered.com/app/1757300/Jump_Space/"
-        ]
-    },
-    "1764240": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "1768660": {
@@ -2826,18 +2572,6 @@
         ]
     },
     "1775220": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
-    "1776600": {
         "art": 1,
         "code": 1,
         "marketing": 1,
@@ -2997,7 +2731,7 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/"
+            "https://aftermath.site/video-games-no-ai/#cryptmaster"
         ]
     },
     "1886910": {
@@ -3105,18 +2839,6 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
-    "1930960": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "1934800": {
         "art": 1,
         "code": 1,
@@ -3126,20 +2848,8 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
-        ]
-    },
-    "1944780": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
@@ -3153,18 +2863,6 @@
         "writing": 1,
         "sources": [
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
-        ]
-    },
-    "1963010": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "1966400": {
@@ -3308,18 +3006,6 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
         ]
     },
-    "2110000": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "2111550": {
         "art": 1,
         "code": 1,
@@ -3386,7 +3072,8 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/"
+            "https://aftermath.site/video-games-no-ai/",
+            "https://bsky.app/profile/greyalien.bsky.social/post/3mymhcugrmc2e"
         ]
     },
     "2146380": {
@@ -3400,18 +3087,6 @@
         "sources": [
             "Slop-Inator developer created this game!",
             "https://blog.dysnomia.studio/blog/en/2026-11-18_generative_ai/"
-        ]
-    },
-    "2153050": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "2158650": {
@@ -3489,30 +3164,6 @@
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
         ]
     },
-    "2177540": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
-    "2177550": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "2184220": {
         "art": 1,
         "code": 1,
@@ -3551,18 +3202,6 @@
         ]
     },
     "2212670": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
-    "2215220": {
         "art": 1,
         "code": 1,
         "marketing": 1,
@@ -3755,9 +3394,9 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "2303200": {
@@ -3773,30 +3412,6 @@
         "marketing": 5,
         "sources": [
             "https://store.steampowered.com/app/2306590/Apewar/"
-        ]
-    },
-    "2313420": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
-    "2317950": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "2319470": {
@@ -3907,9 +3522,9 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "2407400": {
@@ -3970,18 +3585,6 @@
         ]
     },
     "2417530": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
-    "2418500": {
         "art": 1,
         "code": 1,
         "marketing": 1,
@@ -4185,18 +3788,6 @@
         "sources": [
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
-        ]
-    },
-    "2571780": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "2577730": {
@@ -4419,18 +4010,6 @@
             "https://bsky.app/starter-pack/did:plc:awzktsjgx2irvp3lswzgx2cl/3muwoqu6xgf2o"
         ]
     },
-    "2655010": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "2655470": {
         "art": 1,
         "code": 1,
@@ -4491,18 +4070,6 @@
         "sources": [
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
-        ]
-    },
-    "2671440": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "2678990": {
@@ -4579,18 +4146,6 @@
         "sources": [
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
-        ]
-    },
-    "2731230": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "2732210": {
@@ -4907,9 +4462,9 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "2836740": {
@@ -5167,18 +4722,6 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
-    "2929310": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "2936470": {
         "voice": 5,
         "sources": [
@@ -5398,8 +4941,8 @@
         "writing": 1,
         "sources": [
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r",
-            "https://aftermath.site/video-games-no-ai/",
-            "https://bsky.app/starter-pack/did:plc:awzktsjgx2irvp3lswzgx2cl/3muwoqu6xgf2o"
+            "https://bsky.app/starter-pack/did:plc:awzktsjgx2irvp3lswzgx2cl/3muwoqu6xgf2o",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "2999670": {
@@ -5435,18 +4978,6 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
         ]
     },
-    "3008190": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "3011060": {
         "art": 1,
         "code": 1,
@@ -5469,9 +5000,9 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "3017760": {
@@ -5912,18 +5443,6 @@
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
-    "3153360": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "3160580": {
         "art": 5,
         "sources": [
@@ -6013,7 +5532,8 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/"
+            "https://aftermath.site/video-games-no-ai/",
+            "https://bsky.app/profile/greyalien.bsky.social/post/3mymhcugrmc2e"
         ]
     },
     "3206410": {
@@ -6076,18 +5596,6 @@
         "writing": 1,
         "sources": [
             "https://steamcommunity.com/app/3216520/discussions/0/562550517080791691/"
-        ]
-    },
-    "3217090": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "3218230": {
@@ -6338,18 +5846,6 @@
         "sources": [
             "https://store.steampowered.com/curator/46280965/sale/AIGamingFestival",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
-        ]
-    },
-    "3307200": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "3314190": {
@@ -6622,9 +6118,9 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://bsky.app/profile/greyalien.bsky.social/post/3mymhcugrmc2e",
             "https://store.steampowered.com/app/3414580/Forbidden_Solitaire/",
-            "https://aftermath.site/video-games-no-ai/"
+            "https://aftermath.site/video-games-no-ai/",
+            "https://bsky.app/profile/greyalien.bsky.social/post/3mymhcugrmc2e"
         ]
     },
     "3415380": {
@@ -6823,9 +6319,15 @@
     "3450310": {
         "art": 5,
         "code": 5,
+        "marketing": 3,
+        "sound": 3,
+        "translation": 3,
+        "voice": 3,
+        "writing": 3,
         "sources": [
             "https://store.steampowered.com/app/3450310/Europa_Universalis_V/",
-            "https://forum.paradoxplaza.com/forum/developer-diary/tinto-and-our-use-of-ai.1954531/"
+            "https://forum.paradoxplaza.com/forum/developer-diary/tinto-and-our-use-of-ai.1954531/",
+            "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
         ]
     },
     "3458180": {
@@ -6837,20 +6339,8 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
-        ]
-    },
-    "3464820": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
             "https://aftermath.site/video-games-no-ai/"
         ]
     },
@@ -7473,9 +6963,9 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "3630150": {
@@ -7522,8 +7012,8 @@
         "writing": 1,
         "sources": [
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r",
-            "https://aftermath.site/video-games-no-ai/",
-            "https://bsky.app/profile/weindies.org/post/3n2cbyzre6c2f"
+            "https://bsky.app/profile/weindies.org/post/3n2cbyzre6c2f",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "3642000": {
@@ -7614,9 +7104,9 @@
         "writing": 1,
         "sources": [
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r",
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "3657320": {
@@ -7628,9 +7118,9 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "3660860": {
@@ -7684,18 +7174,6 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
         ]
     },
-    "3684320": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "3684810": {
         "art": 1,
         "code": 1,
@@ -7705,9 +7183,9 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "3687090": {
@@ -7807,10 +7285,10 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://bsky.app/starter-pack/did:plc:awzktsjgx2irvp3lswzgx2cl/3muwoqu6xgf2o",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "3724710": {
@@ -7835,9 +7313,10 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+            "https://aftermath.site/video-games-no-ai/",
+            "https://www.gamespot.com/articles/nothing-in-our-games-will-be-ai-generated-ever-says-warframe-director/1100-6539194/"
         ]
     },
     "3732610": {
@@ -7969,9 +7448,9 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "3788120": {
@@ -8096,8 +7575,8 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
-            "https://bsky.app/starter-pack/did:plc:awzktsjgx2irvp3lswzgx2cl/3muwoqu6xgf2o"
+            "https://bsky.app/starter-pack/did:plc:awzktsjgx2irvp3lswzgx2cl/3muwoqu6xgf2o",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "3833620": {
@@ -8166,9 +7645,9 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "3856360": {
@@ -9212,18 +8691,6 @@
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46280965/sale/AIGamingFestival"
         ]
     },
-    "4162050": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
-        ]
-    },
     "4173110": {
         "art": 1,
         "code": 1,
@@ -9535,9 +9002,9 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "4253020": {
@@ -9677,8 +9144,8 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
-            "https://bsky.app/starter-pack/did:plc:awzktsjgx2irvp3lswzgx2cl/3muwoqu6xgf2o"
+            "https://bsky.app/starter-pack/did:plc:awzktsjgx2irvp3lswzgx2cl/3muwoqu6xgf2o",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "4272020": {
@@ -10148,18 +9615,6 @@
         "sources": [
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
             "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
-        ]
-    },
-    "4457030": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "4458440": {
@@ -10763,9 +10218,9 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "4661340": {
@@ -10835,7 +10290,8 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+            "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "4678050": {
@@ -10996,8 +10452,8 @@
         "writing": 1,
         "sources": [
             "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r",
-            "https://aftermath.site/video-games-no-ai/",
-            "https://bsky.app/starter-pack/did:plc:awzktsjgx2irvp3lswzgx2cl/3muwoqu6xgf2o"
+            "https://bsky.app/starter-pack/did:plc:awzktsjgx2irvp3lswzgx2cl/3muwoqu6xgf2o",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "4719600": {
@@ -11073,9 +10529,9 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
             "https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
-            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart"
+            "https://web.archive.org/web/20260000000000*/https://store.steampowered.com/curator/46221620/sale/lowbudgetbigheart",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "4735450": {
@@ -11593,8 +11049,14 @@
     "4920230": {
         "art": 5,
         "code": 5,
+        "marketing": 3,
+        "sound": 3,
+        "translation": 3,
+        "voice": 3,
+        "writing": 3,
         "sources": [
-            "https://forum.paradoxplaza.com/forum/developer-diary/how-we-use-ai.1954525/"
+            "https://forum.paradoxplaza.com/forum/developer-diary/how-we-use-ai.1954525/",
+            "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
         ]
     },
     "4934940": {
@@ -11942,8 +11404,8 @@
         "voice": 1,
         "writing": 1,
         "sources": [
-            "https://aftermath.site/video-games-no-ai/",
-            "https://bsky.app/starter-pack/did:plc:awzktsjgx2irvp3lswzgx2cl/3muwoqu6xgf2o"
+            "https://bsky.app/starter-pack/did:plc:awzktsjgx2irvp3lswzgx2cl/3muwoqu6xgf2o",
+            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "5139220": {
@@ -12148,18 +11610,6 @@
         "writing": 5,
         "sources": [
             "https://store.steampowered.com/app/5427110/Lost_Bitcoin/"
-        ]
-    },
-    "5442050": {
-        "art": 1,
-        "code": 1,
-        "marketing": 1,
-        "sound": 1,
-        "translation": 1,
-        "voice": 1,
-        "writing": 1,
-        "sources": [
-            "https://aftermath.site/video-games-no-ai/"
         ]
     },
     "5475960": {
