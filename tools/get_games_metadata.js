@@ -32,11 +32,13 @@ async function getMetadata(appId) {
 
 	let devLinks = [];
 	let pubLinks = [];
-	if(html.includes(PUB_SEPARATOR)) {
-		devLinks = getLinkHrefIn(html.split('<div class="grid_label">Developer</div>')[1].split(PUB_SEPARATOR)[0]);
-		pubLinks = getLinkHrefIn(html.split(PUB_SEPARATOR)[1].split('<div class="grid_label grid_date">')[0]);
-	} else {
-		devLinks = getLinkHrefIn(html.split('<div class="grid_label">Developer</div>')[1].split('<div class="grid_label grid_date">')[0]);
+	if (html.includes('>Publisher<') || html.includes('>Developer<')) {
+		if (html.includes(PUB_SEPARATOR)) {
+			devLinks = getLinkHrefIn(html.split('<div class="grid_label">Developer</div>')[1].split(PUB_SEPARATOR)[0]);
+			pubLinks = getLinkHrefIn(html.split(PUB_SEPARATOR)[1].split('<div class="grid_label grid_date">')[0]);
+		} else {
+			devLinks = getLinkHrefIn(html.split('<div class="grid_label">Developer</div>')[1].split('<div class="grid_label grid_date">')[0]);
+		}
 	}
 
 	const hasDisclosure = html.includes('AI Generated Content Disclosure');
