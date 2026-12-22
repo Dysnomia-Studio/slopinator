@@ -18,7 +18,7 @@ sources:
 status:
   human: 'Human-made only, no AI usage at all'
   unknown: 'Unknown AI usage'
-  warning: 'Possible AI usage (unsure), check the AI disclosure'
+  warning: 'Possible AI usage (unsure), check the AI disclosure and sources'
   past: 'Past AI-Assisted or AI-generated content, all replaced by human-made work'
   ai: 'AI-Assisted or AI-generated content'
 popup:

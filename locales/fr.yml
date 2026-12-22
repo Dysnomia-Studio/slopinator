@@ -18,7 +18,7 @@ sources:
 status:
   human: "Créé uniquement par des humains, aucune utilisation de l'IA"
   unknown: "Utilisation de l'IA inconnue"
-  warning: "Utilisation possible de l'IA, vérifiez la « Notification de contenu généré par IA »"
+  warning: "Utilisation possible de l'IA, vérifiez la « Notification de contenu généré par IA » et les sources."
   past: 'Contenu assisté par IA ou généré par IA présent dans le passé, mais entièrement remplacé par du contenu créé par des humains'
   ai: 'Contenu assisté par IA ou généré par IA'
 popup:
