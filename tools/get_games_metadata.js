@@ -19,7 +19,9 @@ function getLinkHrefIn(htmlText) {
 	return links;
 }
 
+const DEV_SEPARATOR = '<div class="grid_label">Developer</div>';
 const PUB_SEPARATOR = '<div class="grid_label">Publisher</div>';
+const REL_SEPARATOR = '<div class="grid_label grid_date">';
 
 async function getMetadata(appId) {
 	const httpRes = await fetch('https://store.steampowered.com/app/' + appId + '/?l=english');
@@ -32,13 +34,13 @@ async function getMetadata(appId) {
 
 	let devLinks = [];
 	let pubLinks = [];
-	if (html.includes('>Publisher<') || html.includes('>Developer<')) {
-		if (html.includes(PUB_SEPARATOR)) {
-			devLinks = getLinkHrefIn(html.split('<div class="grid_label">Developer</div>')[1].split(PUB_SEPARATOR)[0]);
-			pubLinks = getLinkHrefIn(html.split(PUB_SEPARATOR)[1].split('<div class="grid_label grid_date">')[0]);
-		} else {
-			devLinks = getLinkHrefIn(html.split('<div class="grid_label">Developer</div>')[1].split('<div class="grid_label grid_date">')[0]);
-		}
+	if (html.includes(PUB_SEPARATOR) && html.includes(DEV_SEPARATOR)) {
+		devLinks = getLinkHrefIn(html.split(DEV_SEPARATOR)[1].split(PUB_SEPARATOR)[0]);
+		pubLinks = getLinkHrefIn(html.split(PUB_SEPARATOR)[1].split(REL_SEPARATOR)[0]);
+	} else if (html.includes(PUB_SEPARATOR) && !html.includes(DEV_SEPARATOR)) {
+		pubLinks = getLinkHrefIn(html.split(PUB_SEPARATOR)[1].split(REL_SEPARATOR)[0]);
+	} else if (!html.includes(PUB_SEPARATOR) && html.includes(DEV_SEPARATOR)) {
+		devLinks = getLinkHrefIn(html.split(DEV_SEPARATOR)[1].split(REL_SEPARATOR)[0]);
 	}
 
 	const hasDisclosure = html.includes('AI Generated Content Disclosure');
