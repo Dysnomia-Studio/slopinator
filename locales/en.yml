@@ -16,7 +16,6 @@ sources:
   pre_gpt: "This game hasn't been updated since ChatGPT or any public major LLM released (2022-11-30)."
   contribute_msg: 'Incorrect or incomplete data? You can contribute to the extension data here!'
 status:
-  disabled: 'No content matching this badge in the game'
   human: 'Human-made only, no AI usage at all'
   unknown: 'Unknown AI usage'
   warning: 'Possible AI usage (unsure), check the AI disclosure'

@@ -16,7 +16,6 @@ sources:
   pre_gpt: "Ce jeu n'a pas été mis à jour depuis la sortie de ChatGPT ou de tout autre grand modèle de langage (LLM) public (30/11/2022)."
   contribute_msg: "Les données sont incorrectes ou incomplètes ? Vous pouvez contribuer aux données de l'extension ici !"
 status:
-  disabled: 'Aucun contenu correspondant à ce badge dans le jeu'
   human: "Créé uniquement par des humains, aucune utilisation de l'IA"
   unknown: "Utilisation de l'IA inconnue"
   warning: "Utilisation possible de l'IA, vérifiez la « Notification de contenu généré par IA »"

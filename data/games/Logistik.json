@@ -7,7 +7,7 @@
         "marketing": "human",
         "sound": "human",
         "translation": "human",
-        "voice": "disabled",
+        "voice": "human",
         "writing": "human"
     },
     "sources": [
