@@ -1,0 +1,16 @@
+{
+    "name": "King Arthur II: The Role-Playing Wargame",
+    "steamStoreAppId": "24480",
+    "aiFlags": {
+        "art": "warning",
+        "code": "warning",
+        "marketing": "warning",
+        "sound": "warning",
+        "translation": "warning",
+        "voice": "warning",
+        "writing": "warning"
+    },
+    "sources": [
+        "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
+    ]
+}
