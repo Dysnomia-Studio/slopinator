@@ -22,5 +22,5 @@ jobs:
       - name: Commit changes
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
-          commit_message: "Auto-regenerate steam_app_data.json"
+          commit_message: "Auto-regenerate game data from developer/publisher list"
           file_pattern: data/games/**
