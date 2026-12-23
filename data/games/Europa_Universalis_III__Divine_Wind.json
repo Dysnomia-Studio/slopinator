@@ -1,0 +1,16 @@
+{
+    "name": "Europa Universalis III: Divine Wind",
+    "steamStoreAppId": "25808",
+    "aiFlags": {
+        "art": "warning",
+        "code": "warning",
+        "marketing": "warning",
+        "sound": "warning",
+        "translation": "warning",
+        "voice": "warning",
+        "writing": "warning"
+    },
+    "sources": [
+        "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
+    ]
+}

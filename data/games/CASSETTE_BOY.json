@@ -1,0 +1,16 @@
+{
+    "name": "CASSETTE BOY",
+    "steamStoreAppId": "2334330",
+    "aiFlags": {
+        "art": "human",
+        "code": "human",
+        "marketing": "human",
+        "sound": "human",
+        "translation": "human",
+        "voice": "human",
+        "writing": "human"
+    },
+    "sources": [
+        "https://www.gamedeveloper.com/business/-we-don-t-believe-in-it-palworld-maker-pocketpair-wont-be-publishing-games-that-use-generative-ai"
+    ]
+}
