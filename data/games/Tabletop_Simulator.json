@@ -1,0 +1,16 @@
+{
+    "name": "Tabletop Simulator",
+    "steamStoreAppId": "286160",
+    "aiFlags": {
+        "art": "human",
+        "code": "ai",
+        "marketing": "unknown",
+        "sound": "human",
+        "translation": "unknown",
+        "voice": "unknown",
+        "writing": "unknown"
+    },
+    "sources": [
+        "https://tabletopsimulator.com/ai-statement"
+    ]
+}
