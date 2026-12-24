@@ -1,0 +1,17 @@
+{
+    "name": "Basement To The Sky",
+    "steamStoreAppId": "4258880",
+    "aiFlags": {
+        "art": "ai",
+        "code": "unknown",
+        "marketing": "unknown",
+        "sound": "ai",
+        "translation": "ai",
+        "voice": "unknown",
+        "writing": "unknown"
+    },
+    "sources": [
+        "https://orange3000k.itch.io/basement-to-the-sky",
+        "https://store.steampowered.com/news/app/4258880/view/381280725229373559"
+    ]
+}
