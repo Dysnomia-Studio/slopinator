@@ -1,3 +1,5 @@
+import SteamAppListPreCookedAIDisclosures from '../entrypoints/steam_app_precooked_ai_disclosures.ts';
+import SteamAppListPreCookedParentApps from '../entrypoints/steam_app_precooked_parent_apps.ts';
 import type { AppMetadata } from "./constants";
 
 const metadataQueries: { [key: number]: Promise<AppMetadata> } = {};
@@ -33,6 +35,15 @@ function parseStorePageHMTMLString(appId: number, html: string) {
 export default async function getMetadataFromStorePage(appId: number) {
 	if (!metadataQueries[appId]) {
 		metadataQueries[appId] = (async (): Promise<AppMetadata> => {
+			const strAppId = appId.toString();
+			if (SteamAppListPreCookedAIDisclosures.includes(appId) && SteamAppListPreCookedParentApps[strAppId]) {
+				console.debug('Data already pre-cooked for ', appId, ' skipping fetch');
+				return {
+					aiDisclosed: true,
+					parentAppId: parseInt(SteamAppListPreCookedParentApps[strAppId]),
+				};
+			}
+
 			let parentAppId = 0;
 			let aiDisclosed;
 

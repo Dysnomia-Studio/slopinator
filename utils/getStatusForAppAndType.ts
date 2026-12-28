@@ -1,15 +1,20 @@
 import SteamAppListBeforeGpt from '../entrypoints/steam_app_before_gpt';
 import SteamAppData from '../entrypoints/steam_app_data';
+import SteamAppListPreCookedParentApps from '../entrypoints/steam_app_precooked_parent_apps.ts';
+import { STATUS_TYPES_UNKNOWN } from './constants.js';
 import getMetadataFromStorePage from './getMetadataFromStorePage';
 import isAIDisclosed from './isAIDisclosed';
-import { STATUS_TYPES_UNKNOWN } from './constants.js';
 
 export default async function getStatusForAppAndType(appId: number, type: string): Promise<number> {
-	globalThis.appMetadata[appId] = await getMetadataFromStorePage(appId);
+	let localAppId: number = Number.parseInt(SteamAppListPreCookedParentApps[appId.toString()] ?? '', 10);
+	if (Number.isNaN(localAppId)) {
+		globalThis.appMetadata[appId] = await getMetadataFromStorePage(appId);
 
-	const localAppId = globalThis.appMetadata[appId].parentAppId ?? appId;
+		localAppId = globalThis.appMetadata[appId].parentAppId ?? appId;
+	}
 
-	if (!SteamAppData?.[localAppId]) {
+	const appData = SteamAppData[localAppId];
+	if (!appData) {
 		if (await isAIDisclosed(localAppId)) {
 			return STATUS_TYPES_WARNING;
 		}
@@ -21,9 +26,9 @@ export default async function getStatusForAppAndType(appId: number, type: string
 		return STATUS_TYPES_UNKNOWN;
 	}
 
-	if (typeof SteamAppData[localAppId][type] !== 'number') {
+	if (typeof appData[type] !== 'number') {
 		return STATUS_TYPES_UNKNOWN;
 	}
 
-	return SteamAppData[localAppId][type];
+	return appData[type];
 }
