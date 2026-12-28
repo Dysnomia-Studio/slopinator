@@ -1570,6 +1570,22 @@
 		]
 	},
 	{
+		"name": "Two-Headed Boy",
+		"itchPage": "https://two-headedboy.itch.io/",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
 		"name": "UmaikiGames",
 		"steamPage": "https://store.steampowered.com/search/?developer=UmaikiGames",
 		"aiFlags": {

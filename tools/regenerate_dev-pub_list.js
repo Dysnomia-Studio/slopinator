@@ -93,6 +93,9 @@ async function applyRulesToGame(appId, data) {
 
 const devPubHashMap = {};
 for (const devPub of devPubList) {
+    if (!devPub.steamPage) {
+        continue;
+    }
     devPubHashMap[devPub.steamPage] = devPub;
 }
 
