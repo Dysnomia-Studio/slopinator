@@ -1,0 +1,16 @@
+{
+    "name": "Adventure Time: Magic Man's Head Games",
+    "steamStoreAppId": "412790",
+    "aiFlags": {
+        "art": "human",
+        "code": "human",
+        "marketing": "human",
+        "sound": "human",
+        "translation": "human",
+        "voice": "human",
+        "writing": "human"
+    },
+    "sources": [
+        "https://aftermath.site/video-games-no-ai/"
+    ]
+}

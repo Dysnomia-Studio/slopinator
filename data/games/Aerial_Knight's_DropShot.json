@@ -1,0 +1,16 @@
+{
+    "name": "Aerial_Knight's DropShot",
+    "steamStoreAppId": "3465190",
+    "aiFlags": {
+        "art": "human",
+        "code": "human",
+        "marketing": "human",
+        "sound": "human",
+        "translation": "human",
+        "voice": "human",
+        "writing": "human"
+    },
+    "sources": [
+        "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+    ]
+}

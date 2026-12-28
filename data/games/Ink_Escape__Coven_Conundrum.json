@@ -1,0 +1,16 @@
+{
+    "name": "Ink Escape: Coven Conundrum",
+    "steamStoreAppId": "3005720",
+    "aiFlags": {
+        "art": "human",
+        "code": "human",
+        "marketing": "human",
+        "sound": "human",
+        "translation": "human",
+        "voice": "human",
+        "writing": "human"
+    },
+    "sources": [
+        "https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+    ]
+}
