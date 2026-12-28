@@ -21,5 +21,5 @@ jobs:
       - name: Commit changes
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
-          commit_message: "Auto-regenerate game data from developer/publisher list"
+          commit_message: "Auto-regenerate precooked game data"
           file_pattern: entrypoints/*.json
