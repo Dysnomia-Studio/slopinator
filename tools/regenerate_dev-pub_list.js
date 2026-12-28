@@ -2,6 +2,8 @@ import fs from 'node:fs/promises';
 import { GENAI_BADGES } from '../utils/constants.js';
 
 const devPubList = JSON.parse(await fs.readFile('data/developer-publishers_list.json'));
+//devPubList.sort((a, b) => a.name.localeCompare(b.name));
+//await fs.writeFile('data/developer-publishers_list.json', JSON.stringify(devPubList, null, 4))
 
 // Remove sources before applying them again
 const allSources = new Set(devPubList.map((x) => x.sources).flat());

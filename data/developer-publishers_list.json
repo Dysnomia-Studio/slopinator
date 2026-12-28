@@ -1,7 +1,7 @@
 [
 	{
-		"name": "Abandoned Sheep",
-		"steamPage": "https://store.steampowered.com/developer/abandonedsheep",
+		"name": "2dchaos",
+		"steamPage": "https://store.steampowered.com/search/?developer=2dchaos",
 		"aiFlags": {
 			"art": "human",
 			"code": "human",
@@ -12,23 +12,7 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
-		]
-	},
-	{
-		"name": "Aetheric Games",
-		"steamPage": "https://store.steampowered.com/developer/Aetheric",
-		"aiFlags": {
-			"art": "human",
-			"code": "human",
-			"marketing": "human",
-			"sound": "human",
-			"translation": "human",
-			"voice": "human",
-			"writing": "human"
-		},
-		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -48,6 +32,72 @@
 		]
 	},
 	{
+		"name": "Abandoned Sheep",
+		"steamPage": "https://store.steampowered.com/developer/abandonedsheep",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
+		"name": "Aerial_Knight",
+		"steamPage": "https://store.steampowered.com/developer/Aerial_Knight",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Aetheric Games",
+		"steamPage": "https://store.steampowered.com/developer/Aetheric",
+		"itchPage": "https://aethericgames.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://aftermath.site/video-games-no-ai/",
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Aevin Abstract",
+		"steamPage": "https://store.steampowered.com/search/?developer=Aevin%20Abstract",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Alblune",
 		"steamPage": "https://store.steampowered.com/developer/alblune",
 		"aiFlags": {
@@ -61,6 +111,22 @@
 		},
 		"sources": [
 			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
+		"name": "Alcalico",
+		"steamPage": "https://store.steampowered.com/search/?developer=Alcalico",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -96,6 +162,87 @@
 		]
 	},
 	{
+		"name": "Amanda Harper",
+		"itchPage": "https://adafish.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "AmyMialee",
+		"itchPage": "https://amymialee.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Andrew Kennedy",
+		"itchPage": "https://andrewjk.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "AngelosLH",
+		"itchPage": "https://angeloslh.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Annihilation Team",
+		"steamPage": "https://store.steampowered.com/curator/46111603",
+		"itchPage": "https://annihilationteam.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Antonio Freyre",
 		"steamPage": "https://store.steampowered.com/search/?developer=Antonio%20Freyre",
 		"aiFlags": {
@@ -112,6 +259,23 @@
 		]
 	},
 	{
+		"name": "APirateHat",
+		"steamPage": "https://store.steampowered.com/developer/apiratehat",
+		"itchPage": "https://apiratehat.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Apparition Games",
 		"steamPage": "https://store.steampowered.com/developer/apparitiongames",
 		"aiFlags": {
@@ -124,7 +288,152 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://aftermath.site/video-games-no-ai/",
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Arrietty",
+		"itchPage": "https://arrietty.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "AttaKat",
+		"itchPage": "https://attakat.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "AttaKat",
+		"itchPage": "https://attakat.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "balmut",
+		"itchPage": "https://balmut.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Bananicorn",
+		"itchPage": "https://bananicorn.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Basically Games",
+		"steamPage": "https://store.steampowered.com/search/?developer=Basically%20Games",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Basically Games, LLC",
+		"steamPage": "https://store.steampowered.com/search/?publisher=Basically%20Games%2C%20LLC",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Basically Games, LLC",
+		"steamPage": "https://store.steampowered.com/search/?publisher=Basically%20Games%2C%20LLC",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Batto",
+		"steamPage": "https://store.steampowered.com/search/?developer=Batto",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -144,9 +453,9 @@
 		]
 	},
 	{
-		"name": "The Beauty Cult",
-		"steamPage": "https://store.steampowered.com/search/?developer=The%20Beauty%20Cult",
-		"aiFlags": {
+		"name": "Blackblooms",
+		"itchPage": "https://blackblooms.itch.io",
+		"aiFlagsIfUnknown": {
 			"art": "human",
 			"code": "human",
 			"marketing": "human",
@@ -156,23 +465,7 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
-		]
-	},
-	{
-		"name": "BowlerTech",
-		"steamPage": "https://store.steampowered.com/publisher/bowlertech",
-		"aiFlags": {
-			"art": "human",
-			"code": "human",
-			"marketing": "human",
-			"sound": "human",
-			"translation": "human",
-			"voice": "human",
-			"writing": "human"
-		},
-		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -224,6 +517,72 @@
 		]
 	},
 	{
+		"name": "BowlerTech",
+		"steamPage": "https://store.steampowered.com/publisher/bowlertech",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
+		"name": "Brite Palette",
+		"itchPage": "https://brite-palette.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Caaz",
+		"itchPage": "https://caaz.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Can't Get Enough Games",
+		"steamPage": "https://store.steampowered.com/search/?developer=Can%27t%20Get%20Enough%20Games",
+		"itchPage": "https://cant-get-enough-games.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://aftermath.site/video-games-no-ai/",
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "CanCanCanaMan",
 		"steamPage": "https://store.steampowered.com/developer/CanCanCanAMan",
 		"aiFlags": {
@@ -240,9 +599,10 @@
 		]
 	},
 	{
-		"name": "Can't Get Enough Games",
-		"steamPage": "https://store.steampowered.com/search/?developer=Can%27t%20Get%20Enough%20Games",
-		"aiFlags": {
+		"name": "Carrot",
+		"steamPage": "https://store.steampowered.com/developer/carrot",
+		"itchPage": "https://justacarrot.itch.io",
+		"aiFlagsIfUnknown": {
 			"art": "human",
 			"code": "human",
 			"marketing": "human",
@@ -252,7 +612,7 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -268,12 +628,13 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://aftermath.site/video-games-no-ai/",
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
-		"name": "Chequered Ink",
-		"steamPage": "https://store.steampowered.com/publisher/chequeredink",
+		"name": "Chairian",
+		"itchPage": "https://chairian.itch.io",
 		"aiFlags": {
 			"art": "human",
 			"code": "human",
@@ -284,7 +645,89 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "ChaosKid",
+		"itchPage": "https://chaos-kid.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Cheekynauts Entertainment",
+		"steamPage": "https://store.steampowered.com/search/?developer=Cheekynauts%20Entertainment",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Chequered Ink",
+		"steamPage": "https://store.steampowered.com/publisher/chequeredink",
+		"itchPage": "https://ci.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://aftermath.site/video-games-no-ai/",
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Claire Scott",
+		"steamPage": "https://store.steampowered.com/search/?developer=Claire%20Scott",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "ClemiDev",
+		"itchPage": "https://clemidev.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -304,8 +747,122 @@
 		]
 	},
 	{
-		"name": "Connor Jennings ",
+		"name": "CMY2K",
+		"steamPage": "https://store.steampowered.com/search/?developer=CMY2K",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Coast Wide Systems Inc.",
+		"steamPage": "https://store.steampowered.com/developer/cws",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Connor Jennings",
 		"steamPage": "https://store.steampowered.com/developer/connorjennings",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://aftermath.site/video-games-no-ai/",
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Cosmic Mocca",
+		"steamPage": "https://store.steampowered.com/search/?developer=Cosmic%20Mocca",
+		"itchPage": "https://cosmic-mocca.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Cozy Cube Games",
+		"steamPage": "https://store.steampowered.com/search/?developer=Cozy%20Cube%20Games",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Cozyflame Games",
+		"steamPage": "https://store.steampowered.com/curator/46260782",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "cumulet",
+		"itchPage": "https://cumulet.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Curdle Games",
+		"steamPage": "https://store.steampowered.com/developer/CURDLE",
 		"aiFlags": {
 			"art": "human",
 			"code": "human",
@@ -320,8 +877,8 @@
 		]
 	},
 	{
-		"name": "Curdle Games",
-		"steamPage": "https://store.steampowered.com/developer/CURDLE",
+		"name": "D-CELL Games",
+		"steamPage": "https://store.steampowered.com/search/?developer=D-CELL%20GAMES",
 		"aiFlags": {
 			"art": "human",
 			"code": "human",
@@ -352,8 +909,25 @@
 		]
 	},
 	{
-		"name": "Daydream Gallery",
-		"steamPage": "https://store.steampowered.com/curator/45609649",
+		"name": "dale coop",
+		"itchPage": "https://dale-coop.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Dark Star Games",
+		"steamPage": "https://store.steampowered.com/developer/DarkStarGames",
+		"itchPage": "https://dark-star-games.itch.io",
 		"aiFlags": {
 			"art": "human",
 			"code": "human",
@@ -364,12 +938,12 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
-		"name": "D-CELL Games",
-		"steamPage": "https://store.steampowered.com/search/?developer=D-CELL%20GAMES",
+		"name": "Daydream Gallery",
+		"steamPage": "https://store.steampowered.com/curator/45609649",
 		"aiFlags": {
 			"art": "human",
 			"code": "human",
@@ -449,6 +1023,118 @@
 		]
 	},
 	{
+		"name": "doodlemancy",
+		"itchPage": "https://doodlemancy.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Dragon1Freak",
+		"itchPage": "https://dragon1freak.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "earacorn",
+		"itchPage": "https://earacorn.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "earend",
+		"steamPage": "https://store.steampowered.com/search/?developer=earend",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "ElSato",
+		"itchPage": "https://satogamedev.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Eric Ramos",
+		"steamPage": "https://store.steampowered.com/search/?developer=Eric%20Ramos",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Evie Smash",
+		"itchPage": "https://eviesmash.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Finji",
 		"steamPage": "https://store.steampowered.com/publisher/finji",
 		"aiFlags": {
@@ -462,6 +1148,71 @@
 		},
 		"sources": [
 			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
+		"name": "Fireye",
+		"itchPage": "https://fireye.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Florent \"Salty\" Martinais",
+		"steamPage": "https://store.steampowered.com/developer/salty-gamedev",
+		"itchPage": "https://salty-gamedev.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Fluffy Buff Jams",
+		"itchPage": "https://fluffybuffjams.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Flying Free Studios",
+		"itchPage": "https://flyingfreestudios.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -513,6 +1264,39 @@
 		]
 	},
 	{
+		"name": "Gem Flannelly",
+		"itchPage": "https://gemflannelly.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Geouug",
+		"steamPage": "https://store.steampowered.com/curator/46191378",
+		"itchPage": "https://geouug.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Ghoul School Co-op",
 		"steamPage": "https://store.steampowered.com/search/?developer=Ghoul%20School%20Co-op",
 		"aiFlags": {
@@ -557,7 +1341,8 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://aftermath.site/video-games-no-ai/",
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -580,17 +1365,50 @@
 		"name": "Grey Alien Games",
 		"steamPage": "https://store.steampowered.com/developer/GreyAlienGames",
 		"aiFlags": {
-	        "art": "human",
-	        "code": "human",
-	        "marketing": "human",
-	        "sound": "human",
-	        "translation": "human",
-	        "voice": "human",
-	        "writing": "human"
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
 		},
 		"sources": [
 			"https://aftermath.site/video-games-no-ai/",
 			"https://bsky.app/profile/greyalien.bsky.social/post/3mymhcugrmc2e"
+		]
+	},
+	{
+		"name": "Grim Baccaris",
+		"itchPage": "https://gcbaccaris.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Harlequin Diver",
+		"steamPage": "https://store.steampowered.com/curator/46134853",
+		"itchPage": "https://harlequindiver.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -606,7 +1424,8 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://aftermath.site/video-games-no-ai/",
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -622,20 +1441,37 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://aftermath.site/video-games-no-ai/",
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Holo-T",
+		"itchPage": "https://holo-t.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
 		"name": "Hooded Horse",
 		"steamPage": "https://store.steampowered.com/developer/HoodedHorse",
 		"aiFlags": {
-	        "art": "human",
-	        "code": "human",
-	        "marketing": "human",
-	        "sound": "human",
-	        "translation": "human",
-	        "voice": "human",
-	        "writing": "human"
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
 		},
 		"sources": [
 			"https://www.gamedeveloper.com/business/-it-s-cancerous-manor-lords-publisher-hooded-horse-wants-to-avoid-genai-like-the-plague"
@@ -658,9 +1494,9 @@
 		]
 	},
 	{
-		"name": "The Hungry Buppis",
-		"steamPage": "https://store.steampowered.com/search/?developer=The%20Hungry%20Buppis",
-		"aiFlags": {
+		"name": "HUSKRAFTS",
+		"steamPage": "https://store.steampowered.com/search/?developer=HUSKRAFTS",
+		"aiFlagsIfUnknown": {
 			"art": "human",
 			"code": "human",
 			"marketing": "human",
@@ -670,7 +1506,7 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -706,8 +1542,24 @@
 		]
 	},
 	{
-		"name": "JoyFlow Games",
-		"steamPage": "https://store.steampowered.com/developer/joyflowgames",
+		"name": "Infinimelon",
+		"steamPage": "https://store.steampowered.com/search/?developer=Infinimelon",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Inkus Alters",
+		"itchPage": "https://inkusalters.itch.io",
 		"aiFlags": {
 			"art": "human",
 			"code": "human",
@@ -718,12 +1570,111 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Jagriff",
+		"steamPage": "https://store.steampowered.com/developer/Jagriff",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "jam_bone",
+		"itchPage": "https://jam-bone.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "James Youngman",
+		"itchPage": "https://jyoungman.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Joan Zahra Dark",
+		"itchPage": "https://whoaitsjoan.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Joan Zahra Dark",
+		"itchPage": "https://whoaitsjoan.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "JoyFlow Games",
+		"steamPage": "https://store.steampowered.com/developer/joyflowgames",
+		"itchPage": "https://jeremyjackson89.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://aftermath.site/video-games-no-ai/",
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
 		"name": "JuhrJuhr",
 		"steamPage": "https://store.steampowered.com/developer/JuhrJuhr",
+		"itchPage": "https://juhrjuhr.itch.io",
 		"aiFlags": {
 			"art": "human",
 			"code": "human",
@@ -734,7 +1685,24 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://aftermath.site/video-games-no-ai/",
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Just Purkey Games",
+		"steamPage": "https://store.steampowered.com/curator/44083597",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -751,6 +1719,22 @@
 		},
 		"sources": [
 			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
+		"name": "Keely Brown",
+		"steamPage": "https://store.steampowered.com/search/?developer=Keely%20Brown",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -786,6 +1770,54 @@
 		]
 	},
 	{
+		"name": "Keur Collectif",
+		"steamPage": "https://store.steampowered.com/curator/46111546",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Kitsune Games",
+		"steamPage": "https://store.steampowered.com/developer/kitsunegames",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Kitsune Games",
+		"steamPage": "https://store.steampowered.com/publisher/kitsunegames",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "KO_OP",
 		"steamPage": "https://store.steampowered.com/developer/ko-op",
 		"aiFlags": {
@@ -799,6 +1831,54 @@
 		},
 		"sources": [
 			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
+		"name": "Ktures",
+		"itchPage": "https://movingthemovingpictures.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Ktures",
+		"itchPage": "https://movingthemovingpictures.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Le Cabinet du Savoir Ludique",
+		"steamPage": "https://store.steampowered.com/developer/cabinetdusavoirludique",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -818,6 +1898,105 @@
 		]
 	},
 	{
+		"name": "Little Tlaloc Interactive LLC",
+		"steamPage": "https://store.steampowered.com/search/?developer=Little%20Tlaloc%20Interactive%20LLC",
+		"itchPage": "https://little-tlaloc-interactive.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "loren schmidt",
+		"itchPage": "https://lorenschmidt.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "LudosGD",
+		"steamPage": "https://store.steampowered.com/search/?developer=LudosGD",
+		"itchPage": "https://ludosgd.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Luke Vincent",
+		"steamPage": "https://store.steampowered.com/search/?developer=Luke%20Vincent",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Lunar Chippy Games",
+		"steamPage": "https://store.steampowered.com/developer/lunarchippy",
+		"itchPage": "https://lunar-chippy.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Lunar Finch",
+		"steamPage": "https://store.steampowered.com/search/?developer=Lunar%20Finch",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Lunoland",
 		"steamPage": "https://store.steampowered.com/developer/lunoland",
 		"aiFlags": {
@@ -834,8 +2013,9 @@
 		]
 	},
 	{
-		"name": "Matchstick Studio",
-		"steamPage": "https://store.steampowered.com/developer/matchstick",
+		"name": "MachineScreen",
+		"steamPage": "https://store.steampowered.com/search/?developer=MachineScreen",
+		"itchPage": "https://machinescreen.itch.io",
 		"aiFlags": {
 			"art": "human",
 			"code": "human",
@@ -846,7 +2026,23 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Magemsoft",
+		"steamPage": "https://store.steampowered.com/developer/magemsoft",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -863,6 +2059,88 @@
 		},
 		"sources": [
 			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
+		"name": "Mapopi",
+		"steamPage": "https://store.steampowered.com/search/?developer=Mapopi",
+		"itchPage": "https://mauriciomarinho.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "MASKII Productions",
+		"steamPage": "https://store.steampowered.com/curator/46119100",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Matchstick Studio",
+		"steamPage": "https://store.steampowered.com/developer/matchstick",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://aftermath.site/video-games-no-ai/",
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Megalukes",
+		"itchPage": "https://megalukes.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Memoriesin8bit",
+		"itchPage": "https://memoriesin8bit.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -914,6 +2192,102 @@
 		]
 	},
 	{
+		"name": "MetagameMike",
+		"itchPage": "https://metagamemike.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "MicalPixel",
+		"steamPage": "https://store.steampowered.com/search/?developer=MicalPixel",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Midnighters Games",
+		"steamPage": "https://store.steampowered.com/publisher/midnighters",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "miffrandir",
+		"itchPage": "https://miffrandir.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Mortal Machines Studio",
+		"steamPage": "https://store.steampowered.com/curator/45242466",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Neckbolt",
+		"steamPage": "https://store.steampowered.com/search/?developer=Neckbolt",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Necrosoft Games",
 		"steamPage": "https://store.steampowered.com/developer/necrosoft",
 		"aiFlags": {
@@ -943,6 +2317,22 @@
 		},
 		"sources": [
 			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
+		"name": "NikkiJay",
+		"steamPage": "https://store.steampowered.com/search/?developer=NikkiJay",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -994,6 +2384,22 @@
 		]
 	},
 	{
+		"name": "Not Jam",
+		"itchPage": "https://not-jam.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Nova-box",
 		"steamPage": "https://store.steampowered.com/publisher/nova-box",
 		"aiFlags": {
@@ -1026,6 +2432,22 @@
 		]
 	},
 	{
+		"name": "Nycoisdreaming",
+		"steamPage": "https://store.steampowered.com/search/?developer=Nycoisdreaming",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "oldflowerGames",
 		"steamPage": "https://store.steampowered.com/publisher/oldflower",
 		"aiFlags": {
@@ -1039,6 +2461,22 @@
 		},
 		"sources": [
 			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
+		"name": "Omni Systems",
+		"steamPage": "https://store.steampowered.com/developer/omnisystems",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -1058,6 +2496,54 @@
 		]
 	},
 	{
+		"name": "PapaPandaGames",
+		"itchPage": "https://papapandagames.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Paradnight Studio",
+		"steamPage": "https://store.steampowered.com/developer/PARADNIGHT",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Paradox Interactive",
+		"steamPage": "https://store.steampowered.com/publisher/paradoxinteractive",
+		"aiFlagsIfUnknown": {
+			"art": "warning",
+			"code": "warning",
+			"marketing": "warning",
+			"sound": "warning",
+			"translation": "warning",
+			"voice": "warning",
+			"writing": "warning"
+		},
+		"sources": [
+			"https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
+		]
+	},
+	{
 		"name": "Patattie Games",
 		"steamPage": "https://store.steampowered.com/search/?developer=Patattie%20Games",
 		"aiFlags": {
@@ -1071,22 +2557,6 @@
 		},
 		"sources": [
 			"https://aftermath.site/video-games-no-ai/"
-		]
-	},
-	{
-		"name": "Paradox Interactive",
-		"steamPage": "https://store.steampowered.com/publisher/paradoxinteractive",
-		"aiFlagsIfUnknown": {
-	        "art": "warning",
-	        "code": "warning",
-	        "marketing": "warning",
-	        "sound": "warning",
-	        "translation": "warning",
-	        "voice": "warning",
-	        "writing": "warning"
-		},
-		"sources": [
-			"https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
 		]
 	},
 	{
@@ -1138,19 +2608,51 @@
 		]
 	},
 	{
+		"name": "pmrd",
+		"steamPage": "https://store.steampowered.com/curator/44857742",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Pocketpair Publishing",
 		"steamPage": "https://store.steampowered.com/publisher/pocketpair",
 		"aiFlags": {
-	        "art": "human",
-	        "code": "human",
-	        "marketing": "human",
-	        "sound": "human",
-	        "translation": "human",
-	        "voice": "human",
-	        "writing": "human"
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
 		},
 		"sources": [
 			"https://www.gamedeveloper.com/business/-we-don-t-believe-in-it-palworld-maker-pocketpair-wont-be-publishing-games-that-use-generative-ai"
+		]
+	},
+	{
+		"name": "Polygon Treehouse",
+		"steamPage": "https://store.steampowered.com/search/?developer=Polygon%20Treehouse",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -1170,6 +2672,22 @@
 		]
 	},
 	{
+		"name": "PossQueen",
+		"steamPage": "https://store.steampowered.com/curator/45518500",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Pressed Elephant",
 		"steamPage": "https://store.steampowered.com/curator/45644233",
 		"aiFlags": {
@@ -1183,6 +2701,38 @@
 		},
 		"sources": [
 			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
+		"name": "Pri",
+		"itchPage": "https://prikarin.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "ProfessorExtra",
+		"itchPage": "https://professorextra.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -1218,6 +2768,54 @@
 		]
 	},
 	{
+		"name": "RamoramaInteractive",
+		"itchPage": "https://ramoramainteractive.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Red Sauce Games",
+		"steamPage": "https://store.steampowered.com/developer/redsaucegames",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Red Squirrel Games",
+		"itchPage": "https://redsquirrelgames.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Red Team Games",
 		"steamPage": "https://store.steampowered.com/search/?developer=Red%20Team%20Games",
 		"aiFlags": {
@@ -1250,6 +2848,22 @@
 		]
 	},
 	{
+		"name": "Reverse Loop",
+		"steamPage": "https://store.steampowered.com/search/?developer=Reverse%20Loop",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Rho Labyrinths",
 		"steamPage": "https://store.steampowered.com/search/?developer=Rho%20Labyrinths%20GmbH",
 		"aiFlags": {
@@ -1263,6 +2877,22 @@
 		},
 		"sources": [
 			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
+		"name": "Robert Carlson",
+		"steamPage": "https://store.steampowered.com/search/?developer=Robert%20Carlson",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -1282,6 +2912,38 @@
 		]
 	},
 	{
+		"name": "Romain Macre",
+		"steamPage": "https://store.steampowered.com/search/?developer=Romain%20Macre",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "S1 Dragon Games",
+		"steamPage": "https://store.steampowered.com/search/?developer=S1%20Dragon%20Games",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Sabbatical Games",
 		"steamPage": "https://store.steampowered.com/developer/SabbaticalGames",
 		"aiFlags": {
@@ -1295,6 +2957,87 @@
 		},
 		"sources": [
 			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
+		"name": "Saffron Streams Interactive",
+		"steamPage": "https://store.steampowered.com/developer/saffronstreamsinteractive",
+		"itchPage": "https://saffron-streams.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Sam Stubbings",
+		"steamPage": "https://store.steampowered.com/developer/samstubbings",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "sasor7i",
+		"itchPage": "https://sasor7i.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Score Studios LLC",
+		"steamPage": "https://store.steampowered.com/developer/Score",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Secret Scroll Software",
+		"steamPage": "https://store.steampowered.com/developer/SecretScrollSoftware",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -1330,6 +3073,40 @@
 		]
 	},
 	{
+		"name": "Slime People",
+		"steamPage": "https://store.steampowered.com/curator/46050609",
+		"itchPage": "https://jil-hue.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Small is Beautiful Studio inc",
+		"steamPage": "https://store.steampowered.com/developer/small",
+		"itchPage": "https://small.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "SMG Studio",
 		"steamPage": "https://store.steampowered.com/developer/SMG",
 		"aiFlags": {
@@ -1358,7 +3135,8 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://aftermath.site/video-games-no-ai/",
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -1394,6 +3172,71 @@
 		]
 	},
 	{
+		"name": "Sophieee",
+		"itchPage": "https://sophiesnothere.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Space Goblin Games",
+		"steamPage": "https://store.steampowered.com/curator/45690941",
+		"itchPage": "https://spacegoblingames.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "SpanishVanguard",
+		"itchPage": "https://spanishvanguard.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "SpanishVanguard",
+		"itchPage": "https://spanishvanguard.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Square Butterfly Interactive",
 		"steamPage": "https://store.steampowered.com/search/?developer=Square%20Butterfly%20Interactive",
 		"aiFlags": {
@@ -1410,6 +3253,39 @@
 		]
 	},
 	{
+		"name": "Steven Rynders",
+		"itchPage": "https://onsensoft.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Stomy",
+		"steamPage": "https://store.steampowered.com/developer/Stomy",
+		"itchPage": "https://stomygame.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Strange Scaffold",
 		"steamPage": "https://store.steampowered.com/developer/strangescaffold",
 		"aiFlags": {
@@ -1422,7 +3298,24 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://aftermath.site/video-games-no-ai/",
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Studio Ephua",
+		"itchPage": "https://studioephua.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -1442,6 +3335,22 @@
 		]
 	},
 	{
+		"name": "Sublexical",
+		"steamPage": "https://store.steampowered.com/search/?developer=Sublexical",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Subliminal",
 		"steamPage": "https://store.steampowered.com/developer/Subliminal",
 		"aiFlags": {
@@ -1455,6 +3364,71 @@
 		},
 		"sources": [
 			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
+		"name": "substract",
+		"steamPage": "https://store.steampowered.com/search/?developer=substract",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "substract",
+		"steamPage": "https://store.steampowered.com/search/?developer=substract",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Taconite",
+		"itchPage": "https://taconitegames.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Tararntula",
+		"steamPage": "https://store.steampowered.com/search/?developer=Tararntula",
+		"itchPage": "https://tararntula.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -1490,6 +3464,70 @@
 		]
 	},
 	{
+		"name": "The Beauty Cult",
+		"steamPage": "https://store.steampowered.com/search/?developer=The%20Beauty%20Cult",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
+		"name": "The Hungry Buppis",
+		"steamPage": "https://store.steampowered.com/search/?developer=The%20Hungry%20Buppis",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
+		"name": "The Spacies",
+		"steamPage": "https://store.steampowered.com/search/?developer=The%20Spacies",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "TheAnimationVoice",
+		"itchPage": "https://theanimationvoice.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Threshold Anomaly Games",
 		"steamPage": "https://store.steampowered.com/developer/thresholdanomaly",
 		"aiFlags": {
@@ -1502,7 +3540,8 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://aftermath.site/video-games-no-ai/",
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -1522,6 +3561,23 @@
 		]
 	},
 	{
+		"name": "TrampolineTales",
+		"steamPage": "https://store.steampowered.com/developer/TrampolineTales",
+		"itchPage": "https://trampolinetales.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
 		"name": "Trinket Studios",
 		"steamPage": "https://store.steampowered.com/publisher/trinketstudios",
 		"aiFlags": {
@@ -1534,7 +3590,8 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://aftermath.site/video-games-no-ai/",
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -1571,7 +3628,7 @@
 	},
 	{
 		"name": "Two-Headed Boy",
-		"itchPage": "https://two-headedboy.itch.io/",
+		"itchPage": "https://two-headedboy.itch.io",
 		"aiFlags": {
 			"art": "human",
 			"code": "human",
@@ -1582,7 +3639,8 @@
 			"writing": "human"
 		},
 		"sources": [
-			"https://aftermath.site/video-games-no-ai/"
+			"https://aftermath.site/video-games-no-ai/",
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	},
 	{
@@ -1599,6 +3657,156 @@
 		},
 		"sources": [
 			"https://aftermath.site/video-games-no-ai/"
+		]
+	},
+	{
+		"name": "Úna-Minh Kavanagh",
+		"itchPage": "https://unaminh.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "UncreativeMedia",
+		"steamPage": "https://store.steampowered.com/search/?publisher=UncreativeMedia",
+		"itchPage": "https://uncreativemedia.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Unlucky Planet Games",
+		"steamPage": "https://store.steampowered.com/developer/UnluckyPlanet",
+		"itchPage": "https://unluckyplanetgames.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Wasteland Games (curator page)",
+		"steamPage": "https://store.steampowered.com/developer/wasteland_games",
+		"itchPage": "https://wasteland-gms.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Wasteland Games (steam search)",
+		"steamPage": "https://store.steampowered.com/search/?developer=Wasteland%20Games",
+		"itchPage": "https://wasteland-gms.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Wraith Games",
+		"steamPage": "https://store.steampowered.com/developer/wraithgames",
+		"itchPage": "https://wraithgames.itch.io",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "Yuri Sizov",
+		"itchPage": "https://yurisizov.itch.io",
+		"steamPage": "https://store.steampowered.com/dev/yurisizov",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "ZAD Games",
+		"itchPage": "https://zad-man.itch.io",
+		"aiFlags": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
+		]
+	},
+	{
+		"name": "zagawee",
+		"steamPage": "https://store.steampowered.com/curator/45511055",
+		"aiFlagsIfUnknown": {
+			"art": "human",
+			"code": "human",
+			"marketing": "human",
+			"sound": "human",
+			"translation": "human",
+			"voice": "human",
+			"writing": "human"
+		},
+		"sources": [
+			"https://bsky.app/starter-pack/eternalskies.neocities.org/3mmorik3mu52r"
 		]
 	}
 ]
