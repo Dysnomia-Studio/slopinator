@@ -1,5 +1,6 @@
 name: Regenerate games from dev/pub list
 on:
+  workflow_dispatch:
   push:
     paths:
       - 'data/developer-publishers_list.json'

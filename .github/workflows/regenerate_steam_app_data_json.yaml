@@ -1,5 +1,6 @@
 name: Regenerate "steam_app_data.json"
 on:
+  workflow_dispatch:
   push:
     paths:
       - 'data/games/**'
