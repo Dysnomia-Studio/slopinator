@@ -14,7 +14,7 @@ for (const appId in gamesMetadata) {
 		parentApps[appId] = appId;
 	}
 
-	if (game.aiDisclosure) {
+	if (game.aiDisclosure || game.hadDisclosure) {
 		aiDisclosures.push(parseInt(appId));
 	}
 }
