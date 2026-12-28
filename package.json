@@ -20,6 +20,9 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@atproto/lex": "^0.8.5",
+    "@atproto/lex-password-session": "^0.4.2",
+    "@bsky/sdk": "^2.0.1",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@wxt-dev/module-react": "^1.2.2",

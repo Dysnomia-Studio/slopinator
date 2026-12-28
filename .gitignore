@@ -26,3 +26,5 @@ web-ext.config.ts
 *.sw?
 
 *.psd
+
+tools/config_bsky.js
