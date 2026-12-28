@@ -19,5 +19,5 @@ for (const appId in gamesMetadata) {
 	}
 }
 
-fs.writeFile('entrypoints/steam_app_precooked_parent_apps.json', JSON.stringify(parentApps));
-fs.writeFile('entrypoints/steam_app_precooked_ai_disclosures.json', JSON.stringify(aiDisclosures));
+fs.writeFile('entrypoints/steam_app_precooked_parent_apps.json', JSON.stringify(parentApps, null, 4));
+fs.writeFile('entrypoints/steam_app_precooked_ai_disclosures.json', JSON.stringify(aiDisclosures, null, 4));
