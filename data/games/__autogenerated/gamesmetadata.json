@@ -23106,7 +23106,8 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/artifexmundi"
-        ]
+        ],
+        "subApps": []
     },
     "406930": {
         "aiDisclosure": false,
@@ -49686,7 +49687,8 @@
         ],
         "publishers": [
             "https://store.steampowered.com/search/?publisher=Gnioto%20VR"
-        ]
+        ],
+        "subApps": []
     },
     "660290": {
         "aiDisclosure": false,
@@ -83402,6 +83404,15 @@
         "publishers": [
             "https://store.steampowered.com/curator/44474586"
         ]
+    },
+    "966460": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": "https://bsky.app/profile/steampowered.com"
+        },
+        "developers": [],
+        "publishers": [],
+        "subApps": []
     },
     "966660": {
         "aiDisclosure": false,
@@ -134856,6 +134867,19 @@
             "https://store.steampowered.com/search/?publisher=ToradySoft"
         ]
     },
+    "1408400": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=GameOn%20Production"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/jetdogs"
+        ],
+        "subApps": []
+    },
     "1408430": {
         "aiDisclosure": false,
         "socials": {
@@ -154828,7 +154852,8 @@
         ],
         "publishers": [
             "https://store.steampowered.com/curator/46180243"
-        ]
+        ],
+        "subApps": []
     },
     "1577240": {
         "aiDisclosure": false,
@@ -178320,6 +178345,19 @@
             "https://store.steampowered.com/publisher/shiravune"
         ]
     },
+    "1788220": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=CuberZ"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=CasGame"
+        ],
+        "subApps": []
+    },
     "1788380": {
         "aiDisclosure": false,
         "socials": {
@@ -185517,6 +185555,19 @@
             "https://store.steampowered.com/publisher/CrunchingKoalas"
         ]
     },
+    "1841330": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Cardinal%20Creek%20Studio"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Cardinal%20Creek%20Studio"
+        ],
+        "subApps": []
+    },
     "1841360": {
         "aiDisclosure": true,
         "socials": {
@@ -186456,6 +186507,19 @@
         "publishers": [
             "https://store.steampowered.com/curator/44756593"
         ]
+    },
+    "1851320": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=OTTOCOM"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=OTTOCOM"
+        ],
+        "subApps": []
     },
     "1851330": {
         "aiDisclosure": false,
@@ -192090,7 +192154,8 @@
         ],
         "publishers": [
             "https://store.steampowered.com/search/?publisher=Lierinwait%20Games"
-        ]
+        ],
+        "subApps": []
     },
     "1918410": {
         "aiDisclosure": false,
@@ -357951,6 +358016,19 @@
         "publishers": [
             "https://store.steampowered.com/search/?publisher=miaow%20games"
         ]
+    },
+    "3428410": {
+        "aiDisclosure": true,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=NinetySix%20Studios"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=NinetySix%20Studios"
+        ],
+        "subApps": []
     },
     "3428500": {
         "aiDisclosure": false,
