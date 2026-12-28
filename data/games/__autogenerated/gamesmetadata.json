@@ -375,7 +375,8 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/FulqrumPublishing"
-        ]
+        ],
+        "subApps": []
     },
     "3170": {
         "aiDisclosure": false,
@@ -824,6 +825,30 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/fenris"
+        ],
+        "subApps": [
+            2830570,
+            1983081,
+            695743,
+            695742,
+            695741,
+            695740,
+            4399740,
+            4383520,
+            4383530,
+            4383540,
+            4383550,
+            1983083,
+            1983170,
+            1983085,
+            1983086,
+            1983087,
+            1983088,
+            1983089,
+            1983090,
+            1125050,
+            2005520,
+            766712
         ]
     },
     "8600": {
@@ -1537,6 +1562,10 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/FulqrumPublishing"
+        ],
+        "subApps": [
+            4715990,
+            4716020
         ]
     },
     "25990": {
@@ -3811,6 +3840,30 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/BohemiaInteractive"
+        ],
+        "subApps": [
+            4198200,
+            2647830,
+            2647760,
+            395180,
+            1021790,
+            601670,
+            304380,
+            288520,
+            332350,
+            571710,
+            639600,
+            275700,
+            744950,
+            249860,
+            798390,
+            1042220,
+            1227700,
+            1616620,
+            1294440,
+            1175380,
+            1681170,
+            1325500
         ]
     },
     "108700": {
@@ -9641,7 +9694,8 @@
         ],
         "publishers": [
             "https://store.steampowered.com/search/?publisher=Dancing%20Devils"
-        ]
+        ],
+        "subApps": []
     },
     "277150": {
         "aiDisclosure": false,
@@ -9942,6 +9996,40 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/paradoxinteractive"
+        ],
+        "subApps": [
+            4241400,
+            4241440,
+            4241420,
+            3417840,
+            3417850,
+            2729490,
+            716670,
+            944290,
+            1140001,
+            1522090,
+            1889490,
+            2380030,
+            2534090,
+            2840100,
+            2863060,
+            518910,
+            844810,
+            1045980,
+            2277860,
+            2863080,
+            498870,
+            1140000,
+            1341520,
+            1749080,
+            2115770,
+            3283220,
+            633310,
+            3417860,
+            2863180,
+            4241410,
+            4241450,
+            4355700
         ]
     },
     "283060": {
@@ -17710,7 +17798,8 @@
         ],
         "publishers": [
             "https://store.steampowered.com/search/?publisher=Bare%20Mettle%20Entertainment"
-        ]
+        ],
+        "subApps": []
     },
     "362660": {
         "aiDisclosure": false,
@@ -20754,7 +20843,8 @@
         ],
         "publishers": [
             "https://store.steampowered.com/search/?publisher=Maya%20Gameworks"
-        ]
+        ],
+        "subApps": []
     },
     "387240": {
         "aiDisclosure": false,
@@ -21181,7 +21271,8 @@
         ],
         "publishers": [
             "https://store.steampowered.com/search/?publisher=NTTGame"
-        ]
+        ],
+        "subApps": []
     },
     "389570": {
         "aiDisclosure": false,
@@ -21488,6 +21579,23 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/egosoft"
+        ],
+        "subApps": [
+            3778100,
+            3419300,
+            2700340,
+            1990040,
+            1701060,
+            1288460,
+            1133000,
+            3781050,
+            3491170,
+            3014950,
+            2288980,
+            1788600,
+            1288490,
+            1277600,
+            1239390
         ]
     },
     "392190": {
