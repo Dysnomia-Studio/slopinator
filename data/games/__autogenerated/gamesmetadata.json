@@ -293110,6 +293110,19 @@
         "developers": [],
         "publishers": []
     },
+    "2868840": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": "https://bsky.app/profile/megacrit.com"
+        },
+        "developers": [
+            "https://store.steampowered.com/developer/megacrit"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/megacrit"
+        ],
+        "subApps": []
+    },
     "2868850": {
         "aiDisclosure": true,
         "socials": {
@@ -300271,6 +300284,20 @@
         "publishers": [
             "https://store.steampowered.com/publisher/dirtyfoxgames"
         ]
+    },
+    "2931750": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=RiMa%20Studio",
+            "https://store.steampowered.com/search/?developer=RiMa%20Studio"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=RiMa%20Studio"
+        ],
+        "subApps": []
     },
     "2931970": {
         "aiDisclosure": false,
@@ -307956,6 +307983,19 @@
             "https://store.steampowered.com/search/?publisher=Optimus%20Minimus"
         ]
     },
+    "2990880": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/curator/45015561"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/curator/45015561"
+        ],
+        "subApps": []
+    },
     "2990970": {
         "aiDisclosure": false,
         "socials": {
@@ -311834,6 +311874,15 @@
             "https://store.steampowered.com/search/?publisher=Robin%20Poe"
         ]
     },
+    "3027550": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": "https://bsky.app/profile/steampowered.com"
+        },
+        "developers": [],
+        "publishers": [],
+        "subApps": []
+    },
     "3027690": {
         "aiDisclosure": false,
         "socials": {
@@ -315376,6 +315425,19 @@
         "publishers": [
             "https://store.steampowered.com/search/?publisher=Pixel%20Game"
         ]
+    },
+    "3054200": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=James%20H.%20Van%20der%20Meulen"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/trashvomitstudios"
+        ],
+        "subApps": []
     },
     "3054210": {
         "aiDisclosure": false,
@@ -323241,6 +323303,19 @@
         "publishers": [
             "https://store.steampowered.com/search/?publisher=%E5%9B%9A%E7%94%9F%E7%97%87%E5%88%B6%E4%BD%9C%E7%BB%84"
         ]
+    },
+    "3126210": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Obazu"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/curator/45129402"
+        ],
+        "subApps": []
     },
     "3127280": {
         "aiDisclosure": false,
@@ -339177,6 +339252,19 @@
             "https://store.steampowered.com/search/?publisher=Liu%20yuwei"
         ]
     },
+    "3250940": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Necoroneko"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Necoroneko"
+        ],
+        "subApps": []
+    },
     "3250970": {
         "aiDisclosure": false,
         "socials": {
@@ -344948,6 +345036,19 @@
         "publishers": [
             "https://store.steampowered.com/publisher/praenaris"
         ]
+    },
+    "3310350": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Franck%20Games"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Franck%20Games"
+        ],
+        "subApps": []
     },
     "3310530": {
         "aiDisclosure": true,
@@ -354027,6 +354128,19 @@
         "publishers": [
             "https://store.steampowered.com/search/?publisher=FENGRUI%20LU"
         ]
+    },
+    "3389490": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Another%20Dimension%20Game%20Studio"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Another%20Dimension%20Game%20Studio"
+        ],
+        "subApps": []
     },
     "3389660": {
         "aiDisclosure": false,
@@ -383079,6 +383193,19 @@
         "developers": [],
         "publishers": []
     },
+    "3682060": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Ion%20Software"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Ion%20Software"
+        ],
+        "subApps": []
+    },
     "3682080": {
         "aiDisclosure": true,
         "socials": {
@@ -407176,6 +407303,9 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/dysnomia"
+        ],
+        "subApps": [
+            4871440
         ]
     },
     "3928710": {

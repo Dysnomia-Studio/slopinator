@@ -24,13 +24,13 @@ const PUB_SEPARATOR = '<div class="grid_label">Publisher</div>';
 const REL_SEPARATOR = '<div class="grid_label grid_date">';
 
 async function getMetadata(appId) {
-	const httpRes = await fetch('https://store.steampowered.com/app/' + appId + '/?l=english');
-	if (httpRes.status !== 200) {
-		console.warn('[Warn] App Id ' + appId + ', status: ' + httpRes.status);
+	const appPageHttpRes = await fetch('https://store.steampowered.com/app/' + appId + '/?l=english');
+	if (appPageHttpRes.status !== 200) {
+		console.warn('[Warn] App Id ' + appId + ', status: ' + appPageHttpRes.status);
 		return null;
 	}
 
-	const html = await httpRes.text();
+	const html = await appPageHttpRes.text();
 
 	let devLinks = [];
 	let pubLinks = [];
@@ -47,7 +47,11 @@ async function getMetadata(appId) {
 	let bskyUrl = null;
 	if (html.includes(BSKY_PREFIX)) {
 		bskyUrl = BSKY_PREFIX + html.split(BSKY_PREFIX)[1].split('"')[0];
-	} 
+	}
+
+	const apiPageHttpRes = await fetch('https://store.steampowered.com/api/appdetails/?&appids=' + appId);
+	const jsonRes = await apiPageHttpRes.json();
+	const appData = jsonRes?.[appId].data;
 
 	return {
 		aiDisclosure: hasDisclosure,
@@ -56,6 +60,7 @@ async function getMetadata(appId) {
 		},
 		developers: devLinks,
 		publishers: pubLinks,
+		subApps: appData?.dlc ?? [],
 	};
 }
 
