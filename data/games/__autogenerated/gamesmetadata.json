@@ -45,7 +45,9 @@
         "publishers": [
             "https://store.steampowered.com/publisher/valve"
         ],
-        "subApps": []
+        "subApps": [
+            323130
+        ]
     },
     "80": {
         "aiDisclosure": false,
@@ -57,7 +59,8 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/valve"
-        ]
+        ],
+        "subApps": []
     },
     "90": {
         "aiDisclosure": false,
@@ -119,10 +122,14 @@
     "240": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/valve"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/valve"
+        ],
         "subApps": []
     },
     "304": {
@@ -152,7 +159,8 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/valve"
-        ]
+        ],
+        "subApps": []
     },
     "440": {
         "aiDisclosure": false,
@@ -241,7 +249,8 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/Tripwire"
-        ]
+        ],
+        "subApps": []
     },
     "1230": {
         "aiDisclosure": false,
@@ -253,24 +262,57 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/Tripwire"
-        ]
+        ],
+        "subApps": []
     },
     "1250": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
-        "subApps": []
+        "developers": [
+            "https://store.steampowered.com/developer/Tripwire"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Tripwire"
+        ],
+        "subApps": [
+            258750,
+            258751,
+            258752,
+            210943,
+            210944,
+            210945,
+            210938,
+            210937,
+            210934,
+            210936,
+            210931,
+            210933,
+            210932,
+            35429,
+            35425,
+            35419,
+            35417,
+            1257,
+            1256,
+            309990,
+            309991
+        ]
     },
     "1300": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Ritual%20Entertainment"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Atari",
+            "https://store.steampowered.com/publisher/NightDiveStudios"
+        ],
+        "subApps": []
     },
     "1510": {
         "aiDisclosure": false,
@@ -337,19 +379,28 @@
     "2200": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=id%20Software"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/bethesda"
+        ],
         "subApps": []
     },
     "2210": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=RavenSoft",
+            "https://store.steampowered.com/search/?developer=id%20Software"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/bethesda"
+        ],
         "subApps": []
     },
     "2270": {
@@ -382,19 +433,27 @@
     "2290": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/bethesda"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/bethesda"
+        ],
         "subApps": []
     },
     "2340": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Rogue%20Entertainment"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/bethesda"
+        ],
         "subApps": []
     },
     "2350": {
@@ -446,10 +505,14 @@
     "2500": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/frozenbyte"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/frozenbyte"
+        ],
         "subApps": []
     },
     "2525": {
@@ -487,10 +550,14 @@
     "2590": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Black%20Element"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/BohemiaInteractive"
+        ],
         "subApps": []
     },
     "2620": {
@@ -636,10 +703,15 @@
     "3270": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Mindware%20Studios"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/PrimeMatter"
+        ],
+        "subApps": []
     },
     "3320": {
         "aiDisclosure": false,
@@ -747,18 +819,28 @@
     "4570": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/curator/35920674"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/curator/35920674"
+        ],
+        "subApps": []
     },
     "4580": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/curator/35920674"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Sega"
+        ],
+        "subApps": []
     },
     "4700": {
         "aiDisclosure": false,
@@ -859,10 +941,14 @@
     "6300": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/Funcom"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Funcom"
+        ],
         "subApps": []
     },
     "6800": {
@@ -880,19 +966,27 @@
     "6880": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/Avalanchestudios"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/squareenix"
+        ],
         "subApps": []
     },
     "6920": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Ion%20Storm"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/EidosMontreal"
+        ],
         "subApps": []
     },
     "7010": {
@@ -1046,10 +1140,14 @@
     "8080": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=IO%20Interactive"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/squareenix"
+        ],
         "subApps": []
     },
     "8170": {
@@ -1371,10 +1469,14 @@
     "10130": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Saber%20Interactive"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Activision"
+        ],
         "subApps": []
     },
     "10230": {
@@ -1513,19 +1615,28 @@
     "12100": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/rockstargames"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/rockstargames"
+        ],
         "subApps": []
     },
     "12110": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/developer/rockstargames"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/rockstargames"
+        ],
+        "subApps": []
     },
     "12364": {
         "aiDisclosure": false,
@@ -1542,10 +1653,14 @@
     "12390": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Parallax%20Arts%20Studio"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/curator/32949234"
+        ],
         "subApps": []
     },
     "12440": {
@@ -1629,10 +1744,16 @@
     "12790": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Blue%20Omega%20Entertainment"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/cmfranchise",
+            "https://store.steampowered.com/publisher/EA"
+        ],
+        "subApps": []
     },
     "12810": {
         "aiDisclosure": false,
@@ -1686,10 +1807,14 @@
     "13240": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Epic%20Games%2C%20Inc."
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Epic%20Games%2C%20Inc."
+        ],
         "subApps": []
     },
     "13570": {
@@ -1719,10 +1844,15 @@
     "13620": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Red%20Storm%20Entertainment"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/ubisoft"
+        ],
+        "subApps": []
     },
     "15160": {
         "aiDisclosure": false,
@@ -1737,10 +1867,14 @@
     "15190": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Gearbox%20Software"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/ubisoft"
+        ],
         "subApps": []
     },
     "15370": {
@@ -1858,10 +1992,14 @@
     "17300": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Crytek"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/EA"
+        ],
         "subApps": []
     },
     "17440": {
@@ -2001,10 +2139,16 @@
     "20570": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/curator/35920674",
+            "https://store.steampowered.com/search/?developer=Feral%20Interactive%20%28Mac%2FLinux%29"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Sega",
+            "https://store.steampowered.com/search/?publisher=Feral%20Interactive%20%28Mac%2FLinux%29"
+        ],
         "subApps": []
     },
     "20710": {
@@ -2117,11 +2261,23 @@
     "22380": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
-        "subApps": []
+        "developers": [
+            "https://store.steampowered.com/developer/obsidian"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/bethesda"
+        ],
+        "subApps": [
+            72840,
+            72760,
+            72750,
+            72740,
+            72730,
+            461160,
+            22470
+        ]
     },
     "22490": {
         "aiDisclosure": false,
@@ -2810,10 +2966,15 @@
     "33230": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Ubisoft%20Montreal"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/ubisoft"
+        ],
+        "subApps": []
     },
     "33289": {
         "aiDisclosure": false,
@@ -2931,11 +3092,17 @@
     "33900": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
-        "subApps": []
+        "developers": [
+            "https://store.steampowered.com/developer/BohemiaInteractive"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/BohemiaInteractive"
+        ],
+        "subApps": [
+            33934
+        ]
     },
     "34019": {
         "aiDisclosure": false,
@@ -3128,10 +3295,14 @@
     "34870": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=City%20Interactive"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/cigames"
+        ],
         "subApps": [
             232647,
             232634,
@@ -3958,11 +4129,18 @@
     "43190": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
-        "subApps": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=KTX%20Software"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Signo%20%26%20Arte"
+        ],
+        "subApps": [
+            525170,
+            1964570
+        ]
     },
     "44100": {
         "aiDisclosure": false,
@@ -4043,10 +4221,14 @@
     "45740": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/curator/34827957"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/capcom"
+        ],
         "subApps": [
             353050,
             353051,
@@ -4270,10 +4452,14 @@
     "48190": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Ubisoft%20Montreal"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/ubisoft"
+        ],
         "subApps": []
     },
     "48220": {
@@ -4420,19 +4606,27 @@
     "50130": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=2K%20Czech"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/2K"
+        ],
         "subApps": []
     },
     "50620": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Vigil%20Games"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/THQNordic"
+        ],
         "subApps": []
     },
     "50640": {
@@ -4545,10 +4739,14 @@
     "55110": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Volition"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/deepsilver"
+        ],
         "subApps": [
             55115,
             276190
@@ -4569,19 +4767,29 @@
     "56400": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/curator/35920674",
+            "https://store.steampowered.com/search/?developer=Feral%20Interactive%20%28Mac%2FLinux%29"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Sega",
+            "https://store.steampowered.com/search/?publisher=Feral%20Interactive%20%28Mac%2FLinux%29"
+        ],
         "subApps": []
     },
     "57300": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/frictionalgames"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/frictionalgames"
+        ],
         "subApps": []
     },
     "57400": {
@@ -4852,10 +5060,15 @@
     "65740": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/developer/BohemiaInteractive"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/BohemiaInteractive"
+        ],
+        "subApps": []
     },
     "65770": {
         "aiDisclosure": false,
@@ -5193,10 +5406,15 @@
     "92000": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Dark%20Energy%20Digital%20Ltd."
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Dark%20Energy%20Digital%20Ltd."
+        ],
+        "subApps": []
     },
     "92200": {
         "aiDisclosure": false,
@@ -5811,10 +6029,15 @@
     "113420": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Little%20Orbit"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Little%20Orbit"
+        ],
+        "subApps": []
     },
     "115110": {
         "aiDisclosure": false,
@@ -5950,10 +6173,14 @@
     "200490": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/BohemiaInteractive"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/BohemiaInteractive"
+        ],
         "subApps": []
     },
     "200530": {
@@ -5968,10 +6195,14 @@
     "200550": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Realmforge%20Studios"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/kalypso"
+        ],
         "subApps": []
     },
     "200910": {
@@ -6040,10 +6271,15 @@
     "201330": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Remedy%20Entertainment"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/rockstargames"
+        ],
+        "subApps": []
     },
     "201420": {
         "aiDisclosure": false,
@@ -6088,10 +6324,17 @@
     "201810": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=MachineGames"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/bethesda"
+        ],
+        "subApps": [
+            426820
+        ]
     },
     "201830": {
         "aiDisclosure": false,
@@ -6147,11 +6390,17 @@
     "201870": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
-        "subApps": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Ubisoft%20Montreal"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/ubisoft"
+        ],
+        "subApps": [
+            201877
+        ]
     },
     "202200": {
         "aiDisclosure": false,
@@ -6231,10 +6480,21 @@
     "202990": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": "https://bsky.app/profile/callofduty.com"
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Treyarch"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Activision"
+        ],
+        "subApps": [
+            219103,
+            219101,
+            219098,
+            219097,
+            219092
+        ]
     },
     "203210": {
         "aiDisclosure": false,
@@ -6508,10 +6768,14 @@
     "206420": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Deep%20Silver%20Volition"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/deepsilver"
+        ],
         "subApps": []
     },
     "206610": {
@@ -6686,6 +6950,19 @@
             "https://store.steampowered.com/search/?publisher=Edge%20of%20Reality"
         ]
     },
+    "208110": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/developer/cyan"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/cyan"
+        ],
+        "subApps": []
+    },
     "208140": {
         "aiDisclosure": false,
         "socials": {
@@ -6803,11 +7080,40 @@
     "208650": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
-        "subApps": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Rocksteady%20Studios"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=WB%20Games"
+        ],
+        "subApps": [
+            367480,
+            313102,
+            313100,
+            313101,
+            350171,
+            350172,
+            356470,
+            401620,
+            401621,
+            401622,
+            401623,
+            401624,
+            401625,
+            401626,
+            401628,
+            401629,
+            401630,
+            401631,
+            401632,
+            401633,
+            401635,
+            405030,
+            405031,
+            405032
+        ]
     },
     "208670": {
         "aiDisclosure": false,
@@ -6837,10 +7143,14 @@
     "209100": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Slant%20Six%20Games"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/capcom"
+        ],
         "subApps": [
             210017,
             210018,
@@ -6980,10 +7290,60 @@
     "209660": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": "https://bsky.app/profile/callofduty.com"
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Sledgehammer%20Games",
+            "https://store.steampowered.com/search/?developer=Raven%20Software"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Activision"
+        ],
+        "subApps": [
+            317660,
+            318794,
+            318793,
+            318792,
+            318791,
+            343595,
+            343600,
+            331066,
+            331065,
+            331064,
+            331067,
+            331070,
+            331071,
+            331069,
+            331068,
+            343610,
+            343611,
+            343612,
+            343613,
+            343614,
+            343615,
+            343598,
+            343592,
+            331062,
+            343597,
+            343599,
+            343593,
+            331061,
+            331060,
+            331063,
+            343594,
+            343591,
+            343596,
+            333084,
+            333081,
+            333082,
+            333083,
+            333087,
+            334221,
+            334220,
+            333088,
+            333080,
+            331072
+        ]
     },
     "209750": {
         "aiDisclosure": false,
@@ -7592,10 +7952,15 @@
     "217100": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Memetic%20Games"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/ATOOI"
+        ],
+        "subApps": []
     },
     "217120": {
         "aiDisclosure": false,
@@ -7977,11 +8342,23 @@
     "222480": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
-        "subApps": []
+        "developers": [
+            "https://store.steampowered.com/developer/capcom"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/capcom"
+        ],
+        "subApps": [
+            229628,
+            229629,
+            229630,
+            229627,
+            229626,
+            229621,
+            229622
+        ]
     },
     "222500": {
         "aiDisclosure": false,
@@ -8287,10 +8664,15 @@
     "228200": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/curator/35920674"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/curator/35920674"
+        ],
+        "subApps": []
     },
     "228280": {
         "aiDisclosure": false,
@@ -8540,10 +8922,15 @@
     "230840": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Zombie%20Studios"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Zombie%20Studios"
+        ],
+        "subApps": []
     },
     "231310": {
         "aiDisclosure": false,
@@ -8560,10 +8947,15 @@
     "231330": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=The%20Farm%2051"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/THQNordic"
+        ],
+        "subApps": []
     },
     "231430": {
         "aiDisclosure": false,
@@ -8621,10 +9013,17 @@
     "232770": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/developer/RWS"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/RWS"
+        ],
+        "subApps": [
+            1986820
+        ]
     },
     "232890": {
         "aiDisclosure": false,
@@ -8649,10 +9048,15 @@
     "232970": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Most%20Wanted%20Entertainment"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/THQNordicMobile"
+        ],
+        "subApps": []
     },
     "233110": {
         "aiDisclosure": false,
@@ -8706,10 +9110,14 @@
     "233350": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Climax%20Studios"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Climax%20Group"
+        ],
         "subApps": []
     },
     "233470": {
@@ -9140,14 +9548,6 @@
             "https://store.steampowered.com/publisher/astragon"
         ]
     },
-    "237110": {
-        "aiDisclosure": false,
-        "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
-        },
-        "developers": [],
-        "publishers": []
-    },
     "237310": {
         "aiDisclosure": false,
         "socials": {
@@ -9274,10 +9674,15 @@
     "238010": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Eidos%20Montreal"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/EidosMontreal"
+        ],
+        "subApps": []
     },
     "238050": {
         "aiDisclosure": false,
@@ -9363,11 +9768,17 @@
     "238320": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
-        "subApps": []
+        "developers": [
+            "https://store.steampowered.com/developer/redbarrels"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/redbarrels"
+        ],
+        "subApps": [
+            273300
+        ]
     },
     "238460": {
         "aiDisclosure": false,
@@ -9420,19 +9831,75 @@
     "239140": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
-        "subApps": []
+        "developers": [
+            "https://store.steampowered.com/developer/Techland"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Techland"
+        ],
+        "subApps": [
+            325724,
+            2971380,
+            3454290,
+            1300710,
+            748340,
+            748341,
+            798540,
+            798541,
+            798543,
+            1034630,
+            325724,
+            335810,
+            302101,
+            435111,
+            325723,
+            347090,
+            798542,
+            436080,
+            436081,
+            436082,
+            1112521,
+            1272090,
+            1272090,
+            1272090,
+            1354960,
+            1184350,
+            1174580,
+            1184351,
+            1454750,
+            1468290,
+            1498210,
+            1524890,
+            1543420,
+            1599030,
+            1647900,
+            1697640,
+            1702060,
+            1762700,
+            1822810,
+            1935540,
+            2971370
+        ]
     },
     "239250": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/developer/MercurySteam"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Konami"
+        ],
+        "subApps": [
+            273150,
+            273151,
+            273152,
+            273153
+        ]
     },
     "239430": {
         "aiDisclosure": false,
@@ -9520,15 +9987,6 @@
             "https://store.steampowered.com/search/?publisher=Actual%20Tools"
         ]
     },
-    "242050": {
-        "aiDisclosure": false,
-        "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
-        },
-        "developers": [],
-        "publishers": [],
-        "subApps": []
-    },
     "242110": {
         "aiDisclosure": false,
         "socials": {
@@ -9596,11 +10054,17 @@
     "242860": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": "https://bsky.app/profile/blackmillgames.bsky.social"
         },
-        "developers": [],
-        "publishers": [],
-        "subApps": []
+        "developers": [
+            "https://store.steampowered.com/developer/BlackmillGames"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/BlackmillGames"
+        ],
+        "subApps": [
+            1247200
+        ]
     },
     "242920": {
         "aiDisclosure": false,
@@ -9911,10 +10375,21 @@
     "246580": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Modern%20Dream"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Sega"
+        ],
+        "subApps": [
+            282520,
+            259210,
+            259211,
+            278131,
+            286920
+        ]
     },
     "246620": {
         "aiDisclosure": false,
@@ -10017,10 +10492,15 @@
     "247307": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Deep%20Silver%20Volition"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/deepsilver"
+        ],
+        "subApps": []
     },
     "247310": {
         "aiDisclosure": false,
@@ -10885,10 +11365,15 @@
     "254480": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Hydravision%20Entertainment"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Mighty%20Rocket%20Studio"
+        ],
+        "subApps": []
     },
     "254590": {
         "aiDisclosure": false,
@@ -10905,10 +11390,14 @@
     "254700": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/capcom"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/capcom"
+        ],
         "subApps": []
     },
     "254820": {
@@ -11304,10 +11793,15 @@
     "259190": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Darkworks",
+            "https://store.steampowered.com/search/?developer=Spiral%20House"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/THQNordic"
+        ],
         "subApps": []
     },
     "259320": {
@@ -11534,10 +12028,18 @@
     "260309": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/curator/35920674",
+            "https://store.steampowered.com/search/?developer=Feral%20Interactive%20%28Mac%29",
+            "https://store.steampowered.com/search/?developer=Feral%20Interactive%20%28Linux%29"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Sega",
+            "https://store.steampowered.com/search/?publisher=Feral%20Interactive%20%28Mac%29",
+            "https://store.steampowered.com/search/?publisher=Feral%20Interactive%20%28Linux%29"
+        ],
         "subApps": []
     },
     "260330": {
@@ -11639,19 +12141,28 @@
     "261030": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Telltale%20Games"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/skyboundgames"
+        ],
         "subApps": []
     },
     "261110": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=KADOKAWA%20GAMES%20%2F%20GRASSHOPPER%20MANUFACTURE"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/deepsilver"
+        ],
+        "subApps": []
     },
     "261490": {
         "aiDisclosure": false,
@@ -12275,10 +12786,14 @@
     "265550": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/curator/34827957"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/capcom"
+        ],
         "subApps": []
     },
     "265590": {
@@ -12604,19 +13119,27 @@
     "267980": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Rage%20Software"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/funboxmedialtd"
+        ],
         "subApps": []
     },
     "268050": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Tango%20Gameworks"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/bethesda"
+        ],
         "subApps": [
             345980,
             354710,
@@ -13039,10 +13562,14 @@
     "271500": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/cigames"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/cigames"
+        ],
         "subApps": []
     },
     "271590": {
@@ -13159,10 +13686,15 @@
     "274130": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Teyon"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Reef"
+        ],
+        "subApps": []
     },
     "274190": {
         "aiDisclosure": false,
@@ -13505,10 +14037,20 @@
     "280160": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/developer/LINCEWORKS"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/LINCEWORKS"
+        ],
+        "subApps": [
+            771720,
+            462391,
+            462390,
+            564400
+        ]
     },
     "280460": {
         "aiDisclosure": false,
@@ -14307,10 +14849,16 @@
     "287020": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=DigiFX%20Interactive"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/NightDiveStudios",
+            "https://store.steampowered.com/publisher/Atari"
+        ],
+        "subApps": []
     },
     "287070": {
         "aiDisclosure": false,
@@ -14366,10 +14914,29 @@
     "287700": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/developer/Konami"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Konami"
+        ],
+        "subApps": [
+            406540,
+            406560,
+            406580,
+            406590,
+            406600,
+            406610,
+            406620,
+            436030,
+            436040,
+            436050,
+            437230,
+            437231,
+            437233
+        ]
     },
     "287920": {
         "aiDisclosure": false,
@@ -14395,14 +14962,6 @@
         "publishers": [
             "https://store.steampowered.com/publisher/dinopoloclub"
         ]
-    },
-    "288080": {
-        "aiDisclosure": false,
-        "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
-        },
-        "developers": [],
-        "publishers": []
     },
     "288270": {
         "aiDisclosure": false,
@@ -14643,10 +15202,14 @@
     "289280": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Plastic%20Reality%20Technologies"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/FulqrumPublishing"
+        ],
         "subApps": []
     },
     "289300": {
@@ -14712,10 +15275,14 @@
     "289500": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=ALTAR%20Interactive"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/FulqrumPublishing"
+        ],
         "subApps": []
     },
     "289520": {
@@ -14746,10 +15313,14 @@
     "289650": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/ubisoft"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/ubisoft"
+        ],
         "subApps": [
             324331,
             324332
@@ -15031,10 +15602,17 @@
     "291650": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Obsidian%20Entertainment"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/XboxGameStudios"
+        ],
+        "subApps": [
+            734070
+        ]
     },
     "291750": {
         "aiDisclosure": false,
@@ -16279,10 +16857,14 @@
     "304430": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/Playdead"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Playdead"
+        ],
         "subApps": []
     },
     "304500": {
@@ -16412,10 +16994,15 @@
     "307290": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Tribe%20Studios"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Tribe%20Studios"
+        ],
+        "subApps": []
     },
     "307350": {
         "aiDisclosure": false,
@@ -16865,10 +17452,14 @@
     "311340": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/Konami"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Konami"
+        ],
         "subApps": []
     },
     "311690": {
@@ -18846,10 +19437,19 @@
     "328760": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/curator/33035573"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Plug%20In%20Digital"
+        ],
+        "subApps": [
+            338770,
+            383130,
+            683610
+        ]
     },
     "328780": {
         "aiDisclosure": false,
@@ -19136,10 +19736,14 @@
     "330830": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/telltalegames"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/2K"
+        ],
         "subApps": []
     },
     "330840": {
@@ -20030,10 +20634,18 @@
     "335670": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Dingaling%20Productions"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/serenityforge"
+        ],
+        "subApps": [
+            379310,
+            336370
+        ]
     },
     "335700": {
         "aiDisclosure": false,
@@ -21812,11 +22424,21 @@
     "349220": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
-        "subApps": []
+        "developers": [
+            "https://store.steampowered.com/developer/alice-and-smith"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/alice-and-smith"
+        ],
+        "subApps": [
+            379750,
+            396810,
+            397370,
+            569850,
+            760340
+        ]
     },
     "349320": {
         "aiDisclosure": false,
@@ -21969,10 +22591,14 @@
     "350080": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=MachineGames"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/bethesda"
+        ],
         "subApps": []
     },
     "350090": {
@@ -22904,11 +23530,24 @@
     "356190": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
-        "subApps": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Monolith%20Productions"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/WBGames"
+        ],
+        "subApps": [
+            716270,
+            533110,
+            561630,
+            561631,
+            561650,
+            561950,
+            666840,
+            784070
+        ]
     },
     "356210": {
         "aiDisclosure": false,
@@ -23845,10 +24484,16 @@
     "360430": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Hangar%2013",
+            "https://store.steampowered.com/search/?developer=Aspyr%20%28Mac%29"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/2K",
+            "https://store.steampowered.com/search/?publisher=Aspyr%20%28Mac%29"
+        ],
         "subApps": []
     },
     "360450": {
@@ -24016,10 +24661,14 @@
     "361300": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Le%20Cartel%20Studio"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/DevolverDigital"
+        ],
         "subApps": []
     },
     "361320": {
@@ -24733,10 +25382,14 @@
     "365590": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Massive%20Entertainment"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/ubisoft"
+        ],
         "subApps": [
             556470,
             596190,
@@ -24766,10 +25419,14 @@
     "365680": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/Blooberteam"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Blooberteam"
+        ],
         "subApps": []
     },
     "365820": {
@@ -26135,10 +26792,17 @@
     "373420": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/developer/larianstudios"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/larianstudios"
+        ],
+        "subApps": [
+            409552
+        ]
     },
     "373440": {
         "aiDisclosure": false,
@@ -26227,10 +26891,17 @@
     "374030": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": "https://bsky.app/profile/variablestate.com"
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/developer/VariableState"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/505Games"
+        ],
+        "subApps": [
+            498020
+        ]
     },
     "374040": {
         "aiDisclosure": false,
@@ -27119,10 +27790,21 @@
     "378540": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/developer/DECK13"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Focus"
+        ],
+        "subApps": [
+            841250,
+            702990,
+            555300,
+            702980,
+            797280
+        ]
     },
     "378580": {
         "aiDisclosure": false,
@@ -28179,10 +28861,15 @@
     "386280": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Reality%20Pump%20Studios"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=TopWare%20Interactive",
+            "https://store.steampowered.com/search/?publisher=ACE"
+        ],
         "subApps": []
     },
     "386290": {
@@ -29420,10 +30107,21 @@
     "391220": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/developer/CrystalDynamics",
+            "https://store.steampowered.com/developer/EidosMontreal",
+            "https://store.steampowered.com/search/?developer=Feral%20Interactive%20%28Mac%29",
+            "https://store.steampowered.com/search/?developer=Feral%20Interactive%20%28Linux%29",
+            "https://store.steampowered.com/search/?developer=Nixxes"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/CrystalDynamics",
+            "https://store.steampowered.com/search/?publisher=Feral%20Interactive%20%28Mac%29",
+            "https://store.steampowered.com/search/?publisher=Feral%20Interactive%20%28Linux%29"
+        ],
+        "subApps": []
     },
     "391240": {
         "aiDisclosure": false,
@@ -29555,10 +30253,14 @@
     "391550": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Pixelbomb%20Games"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Pixelbomb%20Games"
+        ],
         "subApps": []
     },
     "391580": {
@@ -31781,10 +32483,15 @@
     "407810": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/developer/flyingwildhog"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/GoodShepherdEnt"
+        ],
+        "subApps": []
     },
     "407880": {
         "aiDisclosure": false,
@@ -36297,10 +37004,14 @@
     "438740": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=IllFonic"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/GunInteractive"
+        ],
         "subApps": []
     },
     "438780": {
@@ -38589,10 +39300,14 @@
     "456210": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Liber%20Primus%20Games"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Liber%20Primus%20Games"
+        ],
         "subApps": []
     },
     "456390": {
@@ -41957,10 +42672,18 @@
     "488822": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Ubisoft%20Montreal"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/ubisoft"
+        ],
+        "subApps": [
+            5327540,
+            377560
+        ]
     },
     "488860": {
         "aiDisclosure": false,
@@ -42691,10 +43414,17 @@
     "495660": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Telltale%20Games"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/skyboundgames"
+        ],
+        "subApps": [
+            207620
+        ]
     },
     "495680": {
         "aiDisclosure": false,
@@ -43412,11 +44142,23 @@
     "502280": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
-        "subApps": []
+        "developers": [
+            "https://store.steampowered.com/developer/KOEITECMO"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/KOEITECMO"
+        ],
+        "subApps": [
+            569716,
+            569711,
+            569712,
+            569713,
+            569714,
+            569715,
+            569717
+        ]
     },
     "502320": {
         "aiDisclosure": false,
@@ -43608,10 +44350,14 @@
     "503350": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/Milkstone"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Milkstone"
+        ],
         "subApps": [
             691441,
             657350,
@@ -43997,10 +44743,15 @@
     "505630": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/tuataragames"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/VersusEvil",
+            "https://store.steampowered.com/publisher/tinybuild"
+        ],
         "subApps": []
     },
     "505640": {
@@ -45045,11 +45796,40 @@
     "511740": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
-        "subApps": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=INTI%20CREATES%20CO.%2C%20LTD."
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/PQube"
+        ],
+        "subApps": [
+            537790,
+            537770,
+            537780,
+            537120,
+            539780,
+            539790,
+            539800,
+            539810,
+            539820,
+            539830,
+            539840,
+            539850,
+            539860,
+            539870,
+            539880,
+            539890,
+            539900,
+            539910,
+            539920,
+            539930,
+            539940,
+            539950,
+            539960,
+            539970
+        ]
     },
     "511750": {
         "aiDisclosure": false,
@@ -46275,10 +47055,14 @@
     "517630": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/Avalanchestudios"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/squareenix"
+        ],
         "subApps": [
             868424,
             972350,
@@ -48672,10 +49456,14 @@
     "536220": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Telltale%20Games"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/skyboundgames"
+        ],
         "subApps": []
     },
     "536230": {
@@ -50174,10 +50962,15 @@
     "546150": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/curator/34752406"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/curator/34752406"
+        ],
+        "subApps": []
     },
     "546180": {
         "aiDisclosure": false,
@@ -51582,10 +52375,14 @@
     "555450": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Eidos%20Montreal"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/EidosMontreal"
+        ],
         "subApps": []
     },
     "555600": {
@@ -52702,10 +53499,14 @@
     "563500": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Tainted%20Games"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=TAINTED%20GAMES"
+        ],
         "subApps": []
     },
     "563600": {
@@ -55540,10 +56341,14 @@
     "579210": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/Bigmoon"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Bigmoon"
+        ],
         "subApps": []
     },
     "579230": {
@@ -55894,10 +56699,14 @@
     "580930": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Xatrix%20Entertainment"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/curator/32938666"
+        ],
         "subApps": []
     },
     "580950": {
@@ -55974,10 +56783,14 @@
     "581300": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/kingart-games"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/THQNordic"
+        ],
         "subApps": [
             755700
         ]
@@ -56038,10 +56851,14 @@
     "581810": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Predator%20Productions"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Predator%20Productions"
+        ],
         "subApps": []
     },
     "581820": {
@@ -57539,11 +58356,20 @@
     "589670": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
-        "subApps": []
+        "developers": [
+            "https://store.steampowered.com/developer/HBC"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/HBC",
+            "https://store.steampowered.com/publisher/HoundPicked",
+            "https://store.steampowered.com/publisher/WhisperGames",
+            "https://store.steampowered.com/search/?publisher=Kakehashi"
+        ],
+        "subApps": [
+            819390
+        ]
     },
     "589680": {
         "aiDisclosure": false,
@@ -57761,10 +58587,14 @@
     "591130": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=MeepHead%20LLC"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=MeepHead%20LLC"
+        ],
         "subApps": []
     },
     "591140": {
@@ -59287,10 +60117,14 @@
     "599080": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/curator/44441829"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/curator/44441829"
+        ],
         "subApps": [
             996060,
             1186870,
@@ -59475,10 +60309,18 @@
     "600130": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Steel%20Mantis"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/silverlining"
+        ],
+        "subApps": [
+            1166720,
+            1166721
+        ]
     },
     "600170": {
         "aiDisclosure": false,
@@ -61350,10 +62192,14 @@
     "611670": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Bethesda%20Game%20Studios"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/bethesda"
+        ],
         "subApps": []
     },
     "611710": {
@@ -61383,19 +62229,38 @@
     "611750": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Steel%20Arts"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Steel%20Arts"
+        ],
         "subApps": []
     },
     "611790": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/developer/eekgames"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/eekgames"
+        ],
+        "subApps": [
+            4055790,
+            3487780,
+            944540,
+            2363800,
+            1524910,
+            1648810,
+            2783130,
+            2229630,
+            2229631
+        ]
     },
     "611860": {
         "aiDisclosure": false,
@@ -61999,7 +62864,8 @@
         ],
         "publishers": [
             "https://store.steampowered.com/publisher/sonerags"
-        ]
+        ],
+        "subApps": []
     },
     "614900": {
         "aiDisclosure": false,
@@ -63854,10 +64720,14 @@
     "626630": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Reality%20Pump%20Studios"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=TopWare%20Interactive%20ACE"
+        ],
         "subApps": []
     },
     "626680": {
@@ -64591,10 +65461,16 @@
     "631990": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Michaela%20Laws",
+            "https://store.steampowered.com/search/?developer=Ethan%20Nakashima"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Michaela%20Laws"
+        ],
+        "subApps": []
     },
     "632080": {
         "aiDisclosure": false,
@@ -65573,10 +66449,14 @@
     "644830": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/DECK13"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Focus"
+        ],
         "subApps": [
             1162230,
             1137641,
@@ -70925,10 +71805,18 @@
     "679110": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Cyanide%20Studio"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Nacon"
+        ],
+        "subApps": [
+            1330520,
+            1330540
+        ]
     },
     "679160": {
         "aiDisclosure": false,
@@ -71315,10 +72203,14 @@
     "680330": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Lone%20Artisan%20Games"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Lone%20Artisan%20Games"
+        ],
         "subApps": []
     },
     "680340": {
@@ -71364,10 +72256,14 @@
     "680420": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=People%20Can%20Fly"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/squareenix"
+        ],
         "subApps": [
             1785250,
             1228540
@@ -74203,6 +75099,19 @@
         ],
         "subApps": []
     },
+    "695650": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=%E6%B4%8B%E8%91%B1%E5%A4%B4%E7%A7%91%E6%8A%80"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=%E6%B4%8B%E8%91%B1%E5%A4%B4%E7%A7%91%E6%8A%80"
+        ],
+        "subApps": []
+    },
     "695810": {
         "aiDisclosure": false,
         "socials": {
@@ -76854,10 +77763,14 @@
     "713420": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Imaginati"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=FoxNext%20VR%20Studio"
+        ],
         "subApps": []
     },
     "713450": {
@@ -77719,10 +78632,15 @@
     "719040": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/inXile"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/inXile",
+            "https://store.steampowered.com/search/?publisher=Xbox%20Game%20Studios"
+        ],
         "subApps": [
             1382210,
             1522650,
@@ -77994,10 +78912,15 @@
     "720350": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Hidden%20Fields"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/annapurnainteractive"
+        ],
+        "subApps": []
     },
     "720470": {
         "aiDisclosure": false,
@@ -78115,10 +79038,18 @@
     "721180": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": "https://bsky.app/profile/redthreadgames.bsky.social"
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/developer/redthread"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/QUANTICDREAM"
+        ],
+        "subApps": [
+            3147910,
+            3153680
+        ]
     },
     "721300": {
         "aiDisclosure": false,
@@ -78176,10 +79107,15 @@
     "722040": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/curator/37043169"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/curator/37043169"
+        ],
+        "subApps": []
     },
     "722050": {
         "aiDisclosure": false,
@@ -78491,10 +79427,14 @@
     "723810": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Black%20Banshee%20Studios"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Black%20Banshee%20Studios"
+        ],
         "subApps": []
     },
     "723880": {
@@ -79379,10 +80319,14 @@
     "727790": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=VNG%20CORP"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=VNG%20CORP"
+        ],
         "subApps": []
     },
     "727850": {
@@ -83801,10 +84745,14 @@
     "759610": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=VikTor"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=VikTor"
+        ],
         "subApps": []
     },
     "759740": {
@@ -84218,10 +85166,14 @@
     "761600": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/capcom"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/capcom"
+        ],
         "subApps": []
     },
     "761630": {
@@ -91402,10 +92354,15 @@
     "797040": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Darklord%20Ltd.%2C%20China"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Darklord%20Ltd.%2C%20China"
+        ],
+        "subApps": []
     },
     "797060": {
         "aiDisclosure": false,
@@ -93877,10 +94834,16 @@
     "814380": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=FromSoftware%2C%20Inc."
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Activision",
+            "https://store.steampowered.com/publisher/FromSoftware",
+            "https://store.steampowered.com/publisher/CubeGame"
+        ],
         "subApps": []
     },
     "814400": {
@@ -96729,10 +97692,15 @@
     "834530": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/developer/RGGStudio"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/Sega"
+        ],
+        "subApps": []
     },
     "834580": {
         "aiDisclosure": false,
@@ -96938,10 +97906,14 @@
     "836230": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Egerter%20Software"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Rocking%20Pocket%20Games"
+        ],
         "subApps": []
     },
     "836290": {
@@ -98492,10 +99464,14 @@
     "844620": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Earth%20and%20Life%20Software"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Earth%20and%20Life%20Marcoms"
+        ],
         "subApps": []
     },
     "844630": {
@@ -99451,36 +100427,77 @@
     "849176": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/developer/EidosMontreal",
+            "https://store.steampowered.com/developer/CrystalDynamics",
+            "https://store.steampowered.com/search/?developer=Nixxes",
+            "https://store.steampowered.com/search/?developer=Feral%20Interactive%20%28Mac%29",
+            "https://store.steampowered.com/search/?developer=Feral%20interactive%20%28Linux%29"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/CrystalDynamics",
+            "https://store.steampowered.com/search/?publisher=Feral%20Interactive%20%28Mac%29",
+            "https://store.steampowered.com/search/?publisher=Feral%20interactive%20%28Linux%29"
+        ],
+        "subApps": []
     },
     "849177": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/EidosMontreal",
+            "https://store.steampowered.com/developer/CrystalDynamics",
+            "https://store.steampowered.com/search/?developer=Nixxes",
+            "https://store.steampowered.com/search/?developer=Feral%20Interactive%20%28Mac%29",
+            "https://store.steampowered.com/search/?developer=Feral%20interactive%20%28Linux%29"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/CrystalDynamics",
+            "https://store.steampowered.com/search/?publisher=Feral%20Interactive%20%28Mac%29",
+            "https://store.steampowered.com/search/?publisher=Feral%20interactive%20%28Linux%29"
+        ],
         "subApps": []
     },
     "849186": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/EidosMontreal",
+            "https://store.steampowered.com/developer/CrystalDynamics",
+            "https://store.steampowered.com/search/?developer=Nixxes",
+            "https://store.steampowered.com/search/?developer=Feral%20Interactive%20%28Mac%29",
+            "https://store.steampowered.com/search/?developer=Feral%20interactive%20%28Linux%29"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/CrystalDynamics",
+            "https://store.steampowered.com/search/?publisher=Feral%20Interactive%20%28Mac%29",
+            "https://store.steampowered.com/search/?publisher=Feral%20interactive%20%28Linux%29"
+        ],
         "subApps": []
     },
     "849200": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/EidosMontreal",
+            "https://store.steampowered.com/developer/CrystalDynamics",
+            "https://store.steampowered.com/search/?developer=Nixxes",
+            "https://store.steampowered.com/search/?developer=Feral%20Interactive%20%28Mac%29",
+            "https://store.steampowered.com/search/?developer=Feral%20interactive%20%28Linux%29"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/CrystalDynamics",
+            "https://store.steampowered.com/search/?publisher=Feral%20Interactive%20%28Mac%29",
+            "https://store.steampowered.com/search/?publisher=Feral%20interactive%20%28Linux%29"
+        ],
         "subApps": []
     },
     "849410": {
@@ -101444,10 +102461,14 @@
     "860950": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/klei"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/klei"
+        ],
         "subApps": []
     },
     "861010": {
@@ -102565,10 +103586,15 @@
     "868320": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=lovelin"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=lovelin"
+        ],
+        "subApps": []
     },
     "868360": {
         "aiDisclosure": false,
@@ -102621,10 +103647,19 @@
     "868520": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=GRASSHOPPER%20MANUFACTURE%20INC.",
+            "https://store.steampowered.com/search/?developer=Engine%20Software%20BV"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/nisa"
+        ],
+        "subApps": [
+            909850,
+            909851
+        ]
     },
     "868550": {
         "aiDisclosure": false,
@@ -103952,10 +104987,15 @@
     "877730": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": []
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Electrical%20Eagle"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Electrical%20Eagle"
+        ],
+        "subApps": []
     },
     "877750": {
         "aiDisclosure": false,
@@ -104892,10 +105932,14 @@
     "882730": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
+        "developers": [
+            "https://store.steampowered.com/developer/lizardfactory"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/lizardfactory"
+        ],
         "subApps": []
     },
     "883080": {
@@ -104939,11 +105983,29 @@
     "883710": {
         "aiDisclosure": false,
         "socials": {
-            "bluesky": "https://bsky.app/profile/steampowered.com"
+            "bluesky": null
         },
-        "developers": [],
-        "publishers": [],
-        "subApps": []
+        "developers": [
+            "https://store.steampowered.com/developer/capcom"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/capcom"
+        ],
+        "subApps": [
+            920560,
+            920561,
+            920565,
+            920562,
+            920563,
+            920564,
+            920566,
+            920570,
+            920569,
+            920568,
+            920567,
+            920571,
+            1335170
+        ]
     },
     "883790": {
         "aiDisclosure": false,
@@ -178383,7 +179445,9 @@
         "publishers": [
             "https://store.steampowered.com/publisher/AenaonVR"
         ],
-        "subApps": []
+        "subApps": [
+            1362410
+        ]
     },
     "1355090": {
         "aiDisclosure": false,
@@ -192269,6 +193333,21 @@
             "https://store.steampowered.com/search/?publisher=Teorldegames"
         ],
         "subApps": []
+    },
+    "1431190": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/developer/ShortStackStudio"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/publisher/ShortStackStudio"
+        ],
+        "subApps": [
+            1658060
+        ]
     },
     "1431210": {
         "aiDisclosure": false,
@@ -206284,6 +207363,21 @@
             "https://store.steampowered.com/search/?publisher=Prisym%20Games"
         ],
         "subApps": []
+    },
+    "1513910": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Tayfun%20Tuna"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Tayfun%20Tuna"
+        ],
+        "subApps": [
+            2282470
+        ]
     },
     "1513930": {
         "aiDisclosure": false,
@@ -266383,6 +267477,19 @@
         "publishers": [
             "https://store.steampowered.com/publisher/cfk"
         ]
+    },
+    "1890780": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Kontraktor%20Entertainment%20Bureau"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Kontraktor%20Entertainment%20Bureau"
+        ],
+        "subApps": []
     },
     "1890800": {
         "aiDisclosure": false,
@@ -330373,6 +331480,19 @@
         "publishers": [
             "https://store.steampowered.com/publisher/exodrifter"
         ]
+    },
+    "2310550": {
+        "aiDisclosure": false,
+        "socials": {
+            "bluesky": null
+        },
+        "developers": [
+            "https://store.steampowered.com/search/?developer=Sumi%20Labs"
+        ],
+        "publishers": [
+            "https://store.steampowered.com/search/?publisher=Sumi%20Labs"
+        ],
+        "subApps": []
     },
     "2310590": {
         "aiDisclosure": false,
