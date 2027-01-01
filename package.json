@@ -23,11 +23,11 @@
     "@atproto/lex": "^0.8.5",
     "@atproto/lex-password-session": "^0.4.2",
     "@bsky/sdk": "^2.0.1",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@wxt-dev/module-react": "^1.2.2",
-    "typescript": "^7.0.2",
-    "web-ext": "^10.8.0",
+    "typescript": "^7.1.2",
+    "web-ext": "^10.10.0",
     "wxt": "^0.21.5"
   }
 }
